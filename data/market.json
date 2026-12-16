@@ -1,63 +1,63 @@
 {
-  "updated_at": "2026-12-15T20:18:30.731376+00:00",
+  "updated_at": "2026-12-16T12:21:24.940680+00:00",
   "countries": {
     "DE": {
       "news": [
         {
-          "title": "500 Kilo schwere Weltkriegsbombe in Hamburg-Heimfeld entschärft - NDR.de",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONUozVzZ5dFlHMkRxNmxQYlduN19zSmc0emw5NTcyYU1hdVVuS1dTY0JwWHpCNTBxU2EwcURDZGVRQXV6V2dUR3RZYVlkUEpuNTVLUTFDVjVXSUlwQ3VPWmE5ZE9lWkVYLWpIYmNjUTQyaGpGNUZrRVd0V2hQWmxhaEY2LU1qckxwUUVrZFhpYnI1WnpxbVlGY256OVJjRlBBRGZuZXl3ZWluNDVyVU1EczFreElVV2g0TGprTDUxbw?oc=5",
-          "source": "NDR.de",
-          "published": "2026-12-15T19:20:00+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title": "Manuela Schwesig will SPD mit Hubertus Heil führen - DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMWRqRFBHQl9pRWFLYWJDdThYV0thS3Z3ejNCQzF5c0hiRkxrT1NRYl9hZnM0R21xSXBMOGF1RTE4X19PVUVVemRQaEJhX3dNQkdEZVNRY1ZsZlY2N1pMLS1jTHFmMWhLWGRTekxtRzVZVWU1akR0RWgwaG9RNWNubjNFVmszdE5wZ3NURXNPS2tXNFRiZVRlR24taDY3UQ?oc=5",
+          "source": "DIE ZEIT",
+          "published": "2026-12-16T10:09:18+00:00",
+          "scope": "当地媒体关注",
+          "title_zh": "曼努埃拉·施韦西格 (Manuela Schwesig) 希望与胡伯特斯·海尔 (Hubertus Heil) 一起领导社会民主党 - 时代周报",
+          "translation_status": "translated"
         },
         {
-          "title": "Die Polizei bittet um Mithilfe - Polizei Hamburg",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2pKN2REZTBCSC1sTzNscFlKWU5XZVJ4QjFSMFlrUlNvVTV3cllPUG5ySDhvbmhpRjdhTnM3SlY2ZktMdnJISzR2SWFrcmliV0VYR0psNWdsUHRXaURzS3FPdWxVTXhBUm85RWo1aHFuaUZHR1dIb3FmSE50dU82T1NsWQ?oc=5",
-          "source": "Polizei Hamburg",
-          "published": "2026-12-15T16:00:00+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title": "Mehr als diese fünf Dinge müssen Sie über die Trump-Show nicht wissen - STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3FoWUVxcHNiM0ZRd0VqQjVYSE9vM1hndW9rU3A3YVMtbGMwTXZxcld0Rk5EX2s3TU0tZG9xUkhWc2pla0VKaEg5QUpZMVJzLXpSSVBIV0ZTTW4tQjhhS25xVjhHWWg1WDI4eWg3b1FlcmZWZnlRandUOXZ0dWNNQWJXT0FPNGtJNUQwenNrQ1B5N1FUQ1B0VXNwa2R4R0pQVzdrdk5zbEZFNGJkcFE?oc=5",
+          "source": "STERN.de",
+          "published": "2026-12-16T06:02:00+00:00",
+          "scope": "当地媒体关注",
+          "title_zh": "关于特朗普秀，你不需要知道更多关于特朗普秀的五件事 - STERN.de",
+          "translation_status": "translated"
         },
         {
-          "title": "Linke Hochburg in Berlin: Räumung an Rigaer Straße 94 hat begonnen - ZDFheute",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHduTHA2eVdXS2gxOWMzWDJwVmlzOWlocF9oeEt6OHRyNGhOOC1CSENReklXTmE3UDZQV045dE1EMjVVdXRtZmhTTTlndWkxWWRwRVhhUnRHejNTNHc5X09GTDVSOGpTQjU5Q3ZKNVVmWVFpYlZzTjNaTWIwajdCc280ck1LU2k2UzVnaW15cw?oc=5",
-          "source": "ZDFheute",
-          "published": "2026-12-15T17:49:00+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title": "Krankenkassen vor großem Umbau: Bis zu 400 Euro Selbstbehalt und neue Gebühren - WELT",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY3VfZ0NxanJxTnBvakZaQnFHeWZDdjB3eW1zakNTUmZLblpFUWpKV2h6UHgtU3pLcGVnS0J0UUVKZXdDSFRoS1JqMnJWVkhWSkJaeF9fUlJULWt5S29GOWVRV1lBT190NkRPWGRPYnI0ZE9aMktxMkxkTC1HZnVKRm1obHZIMWtQRmtsczNYVWwtbmFPam50ZXI0X3haWWVhMjdDaHZnSzEyMkVDNjR0VGMyZ2FXbkdueFNWcnZxZ2doUHZ2NVQ3eGRsZUNDTHlJZjdvOU1NS0d6LUFNbTNXSW8ycVd5Y3VaRkZRQw?oc=5",
+          "source": "WELT",
+          "published": "2026-12-16T09:46:14+00:00",
+          "scope": "当地媒体关注",
+          "title_zh": "健康保险公司面临重大重组：免赔额高达 400 欧元和新费用 - WELT",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "nico legat",
+          "title": "unfruchtbarkeit",
           "url": "https://trends.google.com/trending/rss?geo=DE",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "不孕症",
+          "translation_status": "translated"
         },
         {
-          "title": "cartagena – sevilla",
+          "title": "sebastian bialecki",
           "url": "https://trends.google.com/trending/rss?geo=DE",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "塞巴斯蒂安·比亚莱茨基",
+          "translation_status": "translated"
         },
         {
-          "title": "antequera – villarreal",
+          "title": "lanz wagenknecht",
           "url": "https://trends.google.com/trending/rss?geo=DE",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:50:00+00:00",
+          "published": "2026-12-16T11:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "兰茨瓦根克内希特",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -293,22 +293,22 @@
       ],
       "gift_signals": [
         {
-          "title": "Kartoffelsalat war gestern: Warum bei der Gen Z an Weihnachten Raclette und Friendsmas boomen - Frankfurter Rundschau",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYXV1VFNqMUVVS3l1cS03c1VLbmFZalJaMW8tQzBMUzdtYVk0aEFTRmpWaEhkQjFrdVJiY2J1YnZhbDg5Sk1aYW1yNktQcC1LZWxHOTZPNDZYekYxN2ZuN05Sd0x0QW81RHlsb3M3MnZmZUk0RDFsc3J4VGRIXzZaMzZmSTdveVJnel81RkZlbGdZTWFYcUVjdXJkTGhiYnpkV2xFSQ?oc=5",
-          "source": "Frankfurter Rundschau",
-          "published": "2026-12-04T19:01:00+00:00",
-          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
           "title": "Mysteriva: Grazer Startup macht Oma zur Detektivin im eigenen Krimi - Trending Topics",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamg5dVVwZVVWNmgzQk5zR1JVdlhzR1REdkJCT1M3MzRYM2NTR2xlS3VqQW95OWlpNVhfUlk2VDR4a1plZ2pmV1pyUjQ4N244Qm5hdl9ycS1VRFRWYnZoMkdkOFBXM2hnbDZSWEw5TXAxX19YUlh0emN5U3owODV5Vjl3bEU5OEhnTkZxNTJFbEFaRXJvODVTQ1o4dXE5QQ?oc=5",
           "source": "Trending Topics",
           "published": "2026-12-14T07:00:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "Mysteriva：格拉茨初创公司将奶奶变成了自己犯罪故事中的侦探 - 热门话题",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Kartoffelsalat war gestern: Warum bei der Gen Z an Weihnachten Raclette und Friendsmas boomen - Frankfurter Rundschau",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYXV1VFNqMUVVS3l1cS03c1VLbmFZalJaMW8tQzBMUzdtYVk0aEFTRmpWaEhkQjFrdVJiY2J1YnZhbDg5Sk1aYW1yNktQcC1LZWxHOTZPNDZYekYxN2ZuN05Sd0x0QW81RHlsb3M3MnZmZUk0RDFsc3J4VGRIXzZaMzZmSTdveVJnel81RkZlbGdZTWFYcUVjdXJkTGhiYnpkV2xFSQ?oc=5",
+          "source": "Frankfurter Rundschau",
+          "published": "2026-12-04T19:01:00+00:00",
+          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
+          "title_zh": "土豆沙拉已成为过去式：为什么拉可雷特奶酪和 Friendsmas 在圣诞节期间受到 Z 世代的欢迎 - 法兰克福评论报",
+          "translation_status": "translated"
         },
         {
           "title": "„Aktiv und Fit“ FTSV Kuchen: Wenn in Kuchen die Schlittenglocken läuten - swp.de",
@@ -316,8 +316,8 @@
           "source": "swp.de",
           "published": "2026-12-08T11:16:09+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "“活力健康”FTSV 蛋糕：当雪橇铃声在蛋糕中响起时 - swp.de",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -326,60 +326,60 @@
     "FR": {
       "news": [
         {
-          "title": "L'équipe de France de handball, accrochée par la Suède à l'Euro, n'a plus son destin en main dans la course aux demi-finales - franceinfo",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTU5jNlNZM2FxekQ0cDgxR1JEQVRqYU5UTnpBdlo0TUxZNW82WGphVjA5MUtVQWJWMEcta2p4MFVVRHZNNjIzdU5QYjJhbnY0S1o1X1hJa0JSQ0pmdXRmS2gtLU03RW5qUG1pbS1sTFpQdW5DdmVoVlRrV0xtRFNvaFFTXzJkQXZMUFE4cURMV0hFNjNQbTFVbFE0WnNHMmRndFh0T2I3MzVITWRHQkRrLWE1dHBtRXQ0dmpPcmF1ZnRXMkszSS1fZ0U3WWFaUGMtMDExeTVUMzBOYlNNS3VVNHNOT2hyU2FjdVkxN0M1NFdISFZzTE1RdFZkVzl1R2NNZTZIWXFKUXQ?oc=5",
-          "source": "franceinfo",
-          "published": "2026-12-15T18:50:02+00:00",
+          "title": "A quelle heure et sur quelle chaîne voir Croatie - France à l'Euro de handball féminin ? - L'Équipe",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU1E4TUVwSG1QN2FyTm9xVVQwR1hDcFFwcVQ3MG10R0pGWjVoV2JsZmt2QnVpOVU2OTVrbF9zaGFGYW85MDA1ems0NE9yWHNFT0NDc2tMUU1hNEVSY2RSVDZwek02RDZQemlBeU1vVWJnWlV2Ylhiak5QeTdlU29PblNQcmJpOWh3b2J2VVZBS0NBVEpHYUxUaHltb25zYndLX0JSYndJZFY3dEljUFM3a0Q0SDVEa1FMMmpwYS1nTm16TDd2N3dYSVVodkwyMVk0?oc=5",
+          "source": "L'Équipe",
+          "published": "2026-12-16T11:57:05+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "在什么时间、通过哪个频道观看克罗地亚对阵法国的女子手球欧洲杯比赛？ - 团队",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Manifestation du 19 décembre à Paris : un parcours de République à Nation déposé par les Gilets jaunes et les organisations étudiantes - Le Parisien",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZ0NwNFpvNDRCRURBV0ZfQTdQV3l3bEhva0lPS2t2TlJwcUt0WW42aXNIOExkVHRHYmVROTY4Z2xXbDkwZnV3RG5udlpEZmZUMHF3TmtqVE5GNkNCRi02RWhBQU9YZ0RBQnIxV25xODNSOERWRHVRNktWa0lzcUhrSFUzak55cHExWFRtU3NuTUtZZmJvLURWOTVxQ2xnREgxdmhWcXFwaXVqS0JzZmU2SFZBUkRXOHd6NkZQeUUteEJHVFlLRlNBRmhGU2wxMnd0NlZxajN1WnUza2tyMnFFRjZTYzREaG8tQ1JXVGNmdHRCcld0WVpfNkxsRmhOOFFoYWplVkRfRVBkMEdSckVuSjljWXltd093RzVRVTdFaVVPTmUyQTVGNDNtUUl5Nm9ueHpV?oc=5",
+          "source": "Le Parisien",
+          "published": "2026-12-16T09:57:13+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "12 月 19 日巴黎示威：黄背心和学生组织提出的从共和国到国家的旅程 - Le Parisien",
+          "translation_status": "translated"
         },
         {
           "title": "EHF Euro femmes 2026 : Comment la France peut-elle encore se qualifier pour les demi-finales du Championnat d'Europe de handball féminin ? - Olympics",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd0tGQlR6c2IxRk1FOFJNYXZPOWsyOEd0bTZyR0FzS3dfeFJPVWV2elQ2TDZxeVJUNm5JQXRPdmVWa3I5MkZTYm9XSmIyZlFaNVlmdTFfVHUxVThvOFZLV2pRVXZZVDdzVUxqa21LaElsVU82ckxoRVkxdUxraVg1Qk94US1IazlzcFZBakYxQ2RrczZQbk1nY0hkUEN6RkcwdmZiQTBmZC1sNTR5bWlWekozRjBrUHh1dm5tTnplWW9YcDJCWkxPcGZsVEs0VW5MVWMtTlllQ0NDTzdWUUpwU2JZaE0taVJCQkVVVk4tNEVqcnZLd0tjMk5PX3I?oc=5",
           "source": "Olympics",
-          "published": "2026-12-15T18:58:28+00:00",
+          "published": "2026-12-16T09:37:18+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Paris Basketball-Olympiacos : à quelle heure et sur quelle chaîne TV voir le match d’EuroLeague - Le Parisien",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdmFDUlNNSURhSmc1MWVmSU0za25LNEprbnZzdE05bTdGZFN0bGk2M05MR0ctelNTWG5YVlVqZ1FOaGtWRVAyVHVQdUVDN2tvRDJscno1bjNKWGhPQXZYLXU0bjFNMVBLV19veU42U3dxeWJmNE5GR3k4SDZoaFU1MUxfbTkwd0F0YUtsdURpclpLX2ZkY2tnSHFiaVdzeGM3RVJHNGRWWVRsaFBwQkh1Qm1FUThjN2NLVWdiY3FCLTJ6NDdXU0hVUEdEWGNUUTE4My0zTzU3Q012Zk5yZTdjYXFpVGJqZGV5RmNSMFUwaVJVN3NXRVB6ckttampueV8wNU96eA?oc=5",
-          "source": "Le Parisien",
-          "published": "2026-12-15T16:45:00+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "EHF Euro Women 2026：法国如何仍有资格进入欧洲女子手球锦标赛半决赛？ - 奥运会",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "margot simond",
+          "title": "courant-jet",
           "url": "https://trends.google.com/trending/rss?geo=FR",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "急流",
+          "translation_status": "translated"
         },
         {
-          "title": "antequera club de fútbol – villarreal",
+          "title": "fff",
           "url": "https://trends.google.com/trending/rss?geo=FR",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:50:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "FF",
+          "translation_status": "translated"
         },
         {
-          "title": "laurent ruquier",
+          "title": "ici",
           "url": "https://trends.google.com/trending/rss?geo=FR",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:50:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "这里",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -661,8 +661,8 @@
           "source": "Toutes les Box",
           "published": "2026-12-13T14:21:09+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "Pierre Garnier（明星学院）将自己的头像印在圣诞礼物纸上，售价 9.99 欧元 - 所有盒子",
+          "translation_status": "translated"
         },
         {
           "title": "25 (très bonnes) idées de cadeaux Noël pour ceux qui ont tout - Harper's BAZAAR France",
@@ -670,17 +670,17 @@
           "source": "Harper's BAZAAR France",
           "published": "2026-12-11T08:41:50+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "给拥有一切的人的 25 个（非常好）圣诞礼物创意 - Harper's BAZAAR France",
+          "translation_status": "translated"
         },
         {
-          "title": "Cadeau fan de foot : nos idées de Noël pour un supporter - footpack.",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QdmlsQUUwd1dUQ0FfeVk1V3l4MDd2ZTg1ZElXdGdvQ0pvQnhCVFhzeFViSzRrcFFRMWQ3R3d1UlRuX1JmaTI2QUlyVVQ1VzhRVWRsUDQ0a21BSjRFOUE?oc=5",
-          "source": "footpack.",
-          "published": "2026-12-10T08:24:00+00:00",
+          "title": "Guichen. Nos idées de cadeaux locaux - Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVXJWYXV4NHdlVm03VjNsY3BINVlHT1ZiSERBNEs3SE1mSDRJWmY1bDNJYXFCZERMRG5GejZtbHhDZnlJMmd2S2M0Q3BOZ2ZMS3AwR1JUbFE2Ync3bkVXUVN0N3ppR002cHdYMzFpRElBRFVKcURKVkl3b2s1SGVEeXVlRVB1MVc0RFFaRWQzamkteHBLRkowQ2xSUW9WVEJselVLbDBkUGoxakdsZWdPUzdlTzFZbUN6RnRJb0NueUw?oc=5",
+          "source": "Ouest-France",
+          "published": "2026-12-12T05:30:15+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "归臣。我们当地的礼物创意 - 法国西部",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -689,60 +689,60 @@
     "ES": {
       "news": [
         {
-          "title": "El Gobierno asegura que no va a atender las peticiones del PP y deja el indulto de García Ortiz en el aire - ABC",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmlCR3pfYnVHMTl1YXhsa1FUeGpwWlpqcHZjWUpFODdZd1R2LTBvSVdHcTlBWjZaZ19XMmFHeEpPRnd6c0lKT19LZmVRZHZzQV91RFlZZ3Jmemd4QWctN1Qzaml6X2lqUVFvak5NaDFMVWdDaHNZTzJEbGdfM3F1RG44b19ZR1lTOUoyeXJ0VlVFQlA4b3V5SUI2VWZiODZDVUHSAacBQVVfeXFMTVYzVHVrYmpnd1hMNXlkYXRMTTJudVdDZkZyY1N2R1pmejN1bEx1blVHU3piTWIyU2ZyMEdYVHZWS0ZCbFpGUGdTTU5MSVQ5YXlhOHk5cWtibDM1T3FkU21MTkplenNqWFNKcHV3Z1A2dXJBcXdvTTZjNW5wOFR4LUl5Y1FYN3Z2dFdjNzdYMXdDZ0dSMWRoeTlSZ05KTFVEUmh2THlyQm8?oc=5",
-          "source": "ABC",
-          "published": "2026-12-15T06:09:34+00:00",
+          "title": "Los citados para el Arosa SC-Atleti - Página oficial del Atlético de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOThkV3EyYm16bUZHZlhLa2pqUENSenBkbEZoMFZldzV2c1EtZl8tYWNpR05mYlBJcmk3dnRwZXI3X25XWlNCa0l1V2c4enhfS1Y2TldselU4M3l2V0hCNEU1d0N4cnNpNnhOel9ROUNXNGFPdnBGMXQ2S0lMWktRdUNTNE1ybk90bmc?oc=5",
+          "source": "Página oficial del Atlético de Madrid",
+          "published": "2026-12-16T08:51:08+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "为阿罗萨竞技队征召的球员 - 马德里竞技队官方页面",
+          "translation_status": "translated"
         },
         {
-          "title": "Real Madrid-Bayern de Múnich: a por una nueva victoria en la Euroliga - Real Madrid CF | Web Oficial",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFloQWNNOW0tSnVXYXotTkp6eFBwSnZQaHRtMmJOczlZcTZNMjRfYzBKTVN4a0Q4X1hKSmpZX1JoRnNoZXNjQTBrVzg1ZXdiZGpQT2tjUTlVOFB1Z1JERndoenFHR0FhNklXSjVyTEVwbFlvMkotbXJtRlhiSHF1bW53VkRQaXB1aFNGRmNmdFl6ZmdoZnJCcDgxZ2U3UzEtWmdZSjJ1cw?oc=5",
-          "source": "Real Madrid CF | Web Oficial",
-          "published": "2026-12-15T10:44:00+00:00",
+          "title": "Real Zaragoza vs FC Barcelona - Copa del Rey J5 - Real Zaragoza",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQi03VTBGNTdaV1oydnJLU2pQdl9ocDZ1LWdXSk1yaDdNbkhxZHhMVVpYdkprWERtTXpzRWNEMk1HNUdyX0J4UTBfWS1NM3ZuZE4yY054SUVWclozSDFjNjctNmo2M3ZKOUFqbGFHekxIb0dwLVdKOG1GdktyLUE3dTlLZWlfNGVfQlVnR1h3aFdsb0pBc0pwVVZLS1VkU0diM05ybVJCUnFvMWc?oc=5",
+          "source": "Real Zaragoza",
+          "published": "2026-12-16T07:19:49+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "皇家萨拉戈萨 vs 巴塞罗那足球俱乐部 - Copa del Rey J5 - 皇家萨拉戈萨",
+          "translation_status": "translated"
         },
         {
-          "title": "Zaragoza - Barcelona, en directo hoy en vídeo el partido de la Copa del Rey - RTVE.es",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0wtU19PYlAtTzFHY0h4STlVZW04S09icTdsaU9SWXVYdHowSzluZVEtSm1UTjVteFhhanZMeVJESWh1ZXR3LWlfa2hWWFhDcnNxUmdPLTFrRndCbTFLbUo2UG1fMnFkbXdMbkVKNWFoQ21BNFJHX0gtakFNVC1SYVBLbnNvTk9wem52WFJzczQ4MjVveTRlajcyYm5mSWJOVDNvTV9reXQ0YnZrNG9tTGdEOHpWeHUxVjdIak5QQVE0Zw?oc=5",
-          "source": "RTVE.es",
-          "published": "2026-12-15T19:15:55+00:00",
+          "title": "La Comunidad de Madrid recupera las conexiones de los autobuses interurbanos con Príncipe Pío tras las obras de la A-5 - Comunidad de Madrid |",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUpqTWRqYjJsVHZJT1E0SW81NldRWndrS0xsTjdMOVpNN2ZUYjRiMXc2Z1RTSUc0Tm14X284YWJ1VGFmUlNWTTdQTjBpNS0tUWliVDNUQi12RHIwTnJEcklYY0xxR1FGb1VyVUFfaUdBbUxYWC1SRkJOYXJ4anA5c2NVYXY5ai1MOWRjRHZydmhUc0pTTktrZ2pkaTdGZ01Ea3BEOHRhZTVhWFFwMDVtbVVsNTRpRVQ4M3k2cTNuVzFicGJ6emx5bg?oc=5",
+          "source": "Comunidad de Madrid |",
+          "published": "2026-12-16T10:20:11+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "A-5 工程完成后，马德里社区恢复了与皮奥王子城的城际巴士连接 - 马德里社区",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "tiempo zaragoza",
+          "title": "salomé pradas",
           "url": "https://trends.google.com/trending/rss?geo=ES",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:10:00+00:00",
+          "published": "2026-12-16T12:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "莎乐美普拉达斯",
+          "translation_status": "translated"
         },
         {
-          "title": "weather tomorrow",
+          "title": "granca live fest 2027",
           "url": "https://trends.google.com/trending/rss?geo=ES",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2027 年格兰卡现场音乐节",
+          "translation_status": "translated"
         },
         {
-          "title": "tve directo",
+          "title": "david uclés",
           "url": "https://trends.google.com/trending/rss?geo=ES",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T11:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "大卫·尤克斯",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -976,8 +976,17 @@
           "source": "EL PAÍS",
           "published": "2026-12-13T05:45:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "带照片的个性化礼物：今年圣诞节令人兴奋的 20 个原创创意 - EL PAÍS",
+          "translation_status": "translated"
+        },
+        {
+          "title": "La Casa de la Juventud oferta antes de Navidad seis talleres de manualidades para elaborar regalos personalizados - Ayuntamiento de Pamplona",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUo2dUtyQjJHQXFud0ttN1NZRkN3eTVYcXJBeWN3UHRQWWtYSFBKS25vV0pvYzhtYUh3dzdXOFp4dHpVZmhGQnJTZjQ4MlNjUnM5d2ZkbFp5X01RdXdSRzVJWVU1NFQxd3V0T2xvN1dVU3NsZ3NZWHkyNVpCeVdRMXpfNVo5WUJuRWNJYzBMUnFJWHdMWXdUdS1jMWlvVXhIOGNHZzZKc1FHa1hpejl3Mmx2clBSMFFzQVFIbA?oc=5",
+          "source": "Ayuntamiento de Pamplona",
+          "published": "2026-12-16T09:19:15+00:00",
+          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
+          "title_zh": "青年之家在圣诞节前提供六个手工艺作坊，制作个性化礼物 - 潘普洛纳市议会",
+          "translation_status": "translated"
         },
         {
           "title": "Regalos personalizados: 10 ideas para acertar - OkDiario",
@@ -985,17 +994,8 @@
           "source": "OkDiario",
           "published": "2026-12-15T06:00:38+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Esta Navidad, regala recuerdos con Wanapix y un 10 % de descuento para la comunidad de La Diversiva - La Diversiva",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3ZXcGw1ajd2Tzc0YlpfRVRnMmUxTUk5cHFISlJRa29yQjZVQVpxV3pCOWQ3Zm5OVlJUX2p6MERKaVdIZGtvRUZJOE0yQ0NTTENUMG85X1I4VE9JcWhlMm05X3FyVnRQRGhXSmVKUXRvT1poNWFHam9kNk45QWxzLTJtdmtiNkc5dXZpVkE3WHFYZ25rMkpTeFE1WEw0ckdRaThOdGFqR1NMcklsQWg4UkM1R0JYcTJ4M0ZSYVRR?oc=5",
-          "source": "La Diversiva",
-          "published": "2026-12-03T19:33:02+00:00",
-          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "个性化礼物：10 个正确创意 - OkDiario",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -1004,60 +1004,60 @@
     "IT": {
       "news": [
         {
-          "title": "Serie A / Anticipi e posiicipi fino alla 21esima giornata - SSC Napoli",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVk4ycWRuaHowblBQT2d5N0IwOHM4X0ZxM3AzMkRua1lsNS1yWjRmeDV3NHlyVFNGZDhuT0lyYndiaWVOanJBdWVobUpHY0w0QzFhNzBRaFBsOGxHR3VseHhka01aZl9JZUVPOE5tbFFSdnRKWExvSnEyWlhpRnQyV3dmVFBxcFBy?oc=5",
-          "source": "SSC Napoli",
-          "published": "2026-12-15T16:02:20+00:00",
+          "title": "Napoli-Fiorentina LIVE stasera alle 21, Allegri perde De Bruyne e Beukema: Lucca dal primo minuto in Coppa Italia? - DAZN",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZWo5TElfcF9wRVpZdDRwN1J3STVuOVkxNkFCeS1teWEwcVB3VGhvOUI3TUlmY0pOekFZdDJWeloxYml1WlpNM29UOGI2MWlRZ3pad1pKVFdlVzNVQTV1ZzY5TTlubVB0RFlGVjllYXQ5XzBhV2t2UHV3Rk9BY1N6WUhQYjN2d1oyeFRtNW0yV2ZUdTJSbE50dEEzQTVQVmxRRllaRUN1UmlteXBTOWFQbHhzLWMyaE8yTmRNUUxxZDBTeXFmMUM1Z0U5NkJlcm93cmQxTEhhZFU?oc=5",
+          "source": "DAZN",
+          "published": "2026-12-16T11:15:03+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "那不勒斯-佛罗伦萨今晚 9 点直播，阿莱格里失去德布劳内和贝乌凯马：意大利杯第一分钟卢卡？ - 达兹恩",
+          "translation_status": "translated"
         },
         {
-          "title": "Manovra 2027, oggi in Commissione emendamenti del governo: quali sono - Sky TG24",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmh5TDdaS0hsZnVaVFdBejdtOGdMZ3dtNGMzQ1pyVDlXY25LaDJjZ0VxWTZLOW5JTWx6b1l4OFNjdHBVZVZURTV2N1JKQWFiN0UwSnlEaGc0TFFmQVZQTFhUWG9SSE9SLXQ0U1ludzhGUmNJOVpXdkYxeUFhUTBWaHh0bHdSR1liR1dUaTZacjJYSVV3?oc=5",
+          "title": "Del Monte® Coppa Italia: al via la prevendita per la Final Four di Roma - Federazione Italiana Pallavolo",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGNIS1Z1Z0tCeHo3bVdRM01fdzNRSVVUcTdMeTFiUzZDMXRIRFZhNDNPQWplLWhxNEZ3WFdOWHp5N04tUDNTdlUzWklVT3YyOXBKQndNV0xLUEtVbzNmN0tHMXVFRUdRYXdpbVkyeVY2aDkwVkdnZXZzbHU2akg0SlltLUtfSUw1NFEyVllYWGE0ck0?oc=5",
+          "source": "Federazione Italiana Pallavolo",
+          "published": "2026-12-16T09:01:37+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "德尔蒙特®意大利杯：罗马四强预售 - 意大利排球联合会开始",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Rapina milionaria a Milano, coppia di imprenditori sequestrata in casa. Cosa sappiamo - Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGaC1pYjZ5Yks4aWJTX0VnLWVNMDN4d20waTZBUlI0VWJSdmpFOHRhMW85RnloV3I3Yi10NkFQdDBQT1VGOXh5SGN6ak03SWQ2SW5IRU1BMzU4WjE4OC05TlM5alEyeUVWMVY4azdkMmhQclpjQ2pqS2dsZ052QQ?oc=5",
           "source": "Sky TG24",
-          "published": "2026-12-15T18:37:28+00:00",
+          "published": "2026-12-16T07:34:37+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "A Milano una coppia di imprenditori è stata sequestrata e rapinata in casa: sono stati rubati 100mila euro e oggetti preziosi - Il Post",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmRvb2JMc0RWSmgwX216Wjlvb2NCYnBlR0NUX1RSV0dVMEx0RTRtNVE0akFpQkNpM1ZlY3RnX3dMb1NIU21SeWFINUNYa3BZWHMtYXdFOFNkZVBYbUM2Ry02cTlZNklQX1VmZ3hDcU9IOFhiOXZ6a0Z6c3BiZnZLYTJR?oc=5",
-          "source": "Il Post",
-          "published": "2026-12-15T17:29:08+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "米兰百万富翁抢劫案，商人夫妇在家中被抓获。我们所知道的 - 天空 TG24",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "superenalotto 15 dicembre 2026",
+          "title": "antonio conte",
           "url": "https://trends.google.com/trending/rss?geo=IT",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "安东尼奥·孔特",
+          "translation_status": "translated"
         },
         {
-          "title": "sciopero treni",
+          "title": "claudio ranieri",
           "url": "https://trends.google.com/trending/rss?geo=IT",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "克劳迪奥·拉涅利",
+          "translation_status": "translated"
         },
         {
-          "title": "floriana gurrieri",
+          "title": "jorge mendes",
           "url": "https://trends.google.com/trending/rss?geo=IT",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "豪尔赫·门德斯",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -1248,8 +1248,8 @@
           "source": "Italia Top Games",
           "published": "2026-12-14T06:24:38+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "xTool：圣诞节最好的礼物就是您制作的礼物！发现真正独特创意的三种工具 - Italia Top Games",
+          "translation_status": "translated"
         },
         {
           "title": "A Bari è Secret Santa mania, regali a meno di 20 euro per amici e colleghi: le idee più originali - Telebari",
@@ -1257,8 +1257,8 @@
           "source": "Telebari",
           "published": "2026-12-09T07:40:47+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "在巴里，这是秘密圣诞老人狂热，以不到 20 欧元的价格送给朋友和同事的礼物：最原始的想法 - Telebari",
+          "translation_status": "translated"
         },
         {
           "title": "Natale 2027, ecco i nuovi mestieri delle Feste: dal Christmas planner al tree decorator per vip - Corriere Torino",
@@ -1266,8 +1266,8 @@
           "source": "Corriere Torino",
           "published": "2026-12-12T17:41:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2027 年圣诞节，新的节日职业：从圣诞节策划师到 VIP 圣诞树装饰师 - Corriere Torino",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -1276,60 +1276,60 @@
     "NL": {
       "news": [
         {
-          "title": "Woningbrand op Forellendaal in Den Haag - AD.nl",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFdBeU1EYVV4Y3RienN1ZmJJMVd3aTNHUzhvajJzcUFRVUhZYnRzTExXQVYtRUJFaWpFQ3c0YVJKY2NicGp3ekNPMG1ZcG0xV1NPOWZxZWdhR0k2TkVMaGZfN2pPMWZoMFlwSWJ1c2lvTTlXc2JtVDk2SjQ5X3g2VEp2MnR4N2dyZWRicnRzVk0?oc=5",
-          "source": "AD.nl",
-          "published": "2026-12-15T17:45:50+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Tramlijn 6: werkzaamheden starten - Gemeente Den Haag",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSFpiNGRLbXFmeUlKcUNydUZtNXU3MG4zNnpESlVmTW1IT1U4R0JMN0pqZEJ5WndYWWdUOWtTMlNfcGl2WVFxS1hWRzE5Y1pmeXVCVGtVQkR0YjFYVXhBbjBBdmFPSzQzSHk2MWJPVmZzaVlKTldTdmNyS1NZak9ZR3FWYk9hTXB1OWhBS2xjaDlnWW5rN3FXeV9UN1lvQ2FTZzZ2aHB4czNDSnow?oc=5",
+          "title": "Nieuw wonen in Den Haag - Gemeente Den Haag",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81b3Q5clhGRDlycmhHRTBYUWFrR3BmSjYxQXBaQTFnaWVhQnBEOWpBN2hhc1haSkxOdmM5ank5dHVrNEcwNE9MeFdYSWlTLXA0dmlObHl3RlpUOU8tdm1hUlY2cnY4WDV1?oc=5",
           "source": "Gemeente Den Haag",
-          "published": "2026-12-15T14:32:13+00:00",
+          "published": "2026-12-16T07:32:46+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "海牙的新生活 - 海牙市政府",
+          "translation_status": "translated"
         },
         {
-          "title": "Video | Van der Plas, Graus en Keijzer zingen samen kerstliedjes in Den Haag - NU",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTnJJZDB2RWM2TUp3dWQ0bk9KenlkOWsxRVI2eHZ2MWhxMU94OENLMUlNenBnSkdCdVZhdUJmOUNSUDA2WkRGSGd2UGlCVkZFZzVUMExLV1BUYmY4cE5UVTZlMUUzaXozYzNxNDRYRi1LTFlTNXFma2JZUDhjTHQyTndoeGcyeUdYbFU3SXhRelFfWUJVSnJXTkVkV2FjNVFselA2VmN3?oc=5",
+          "title": "Drietal krijgt tot vijf jaar cel voor fatale mishandeling in Den Haag - NU",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEtHQzBqOXFmeTc1cEJfQW5vOXEyeHBRby1zeXdQN1VaT3pfTmVONXp5c1N2V1g2Y19jNy1xYk5jWVBaZ0RzN1A4SFFTN2dZQ0RnU3FGczZ3SmdLSHJEMURyNER3UkpxU2pyOHNKVGlUQ0daR0RhYXNHdTU1VThuZWh4dW1OTEpKaVhLSmZyUHNZcHFRTThFZUhWX0tQSXdhYVY3SWE1dVU1ZmNCeVNCNw?oc=5",
           "source": "NU",
-          "published": "2026-12-15T16:20:32+00:00",
+          "published": "2026-12-16T09:17:35+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "三人因海牙致命袭击罪被判处最高五年监禁 - 现在",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Melding van steekpartij bij basisschool Van Ostadeschool in Den Haag - AD.nl",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR3BPaTk3ckgwT2lHbkFsM0gyX290bkNCYzM4MWlrSm1FZHpYbF8tanpwOWtIZ1ZhaUJ6RDFpczZsYkpxTjgwWk16bXM3M1U4VnlpMTZudEdMU1BEX1NjYXF3VnpJbWtMV2dOMHJBZV9tbHlvcFJsYkctSHI2ZnVadEVBci1LdEJUaUxsRUpvLS1vaUVLU3NVUlZ6SExacTd2TEJCcDRURERWMml2WUpZTkNzUGxDZ2c?oc=5",
+          "source": "AD.nl",
+          "published": "2026-12-16T11:55:09+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "海牙 Van Ostadeschool 小学发生刺伤事件的报告 - AD.nl",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "programma wk darts",
+          "title": "martien meiland",
           "url": "https://trends.google.com/trending/rss?geo=NL",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "马丁·梅兰",
+          "translation_status": "translated"
         },
         {
-          "title": "kinderopvang cao",
+          "title": "gastón ávila",
           "url": "https://trends.google.com/trending/rss?geo=NL",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:40:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "加斯顿阿维拉",
+          "translation_status": "translated"
         },
         {
-          "title": "avengers endgame",
+          "title": "maarten van rossem",
           "url": "https://trends.google.com/trending/rss?geo=NL",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:30:00+00:00",
+          "published": "2026-12-16T11:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "马丁·范·罗森",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -1530,8 +1530,8 @@
           "source": "VRT",
           "published": "2026-12-12T07:01:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "“你也可以将爱融入提示中”：如何通过人工智能搜索礼物实际上是有价值的 - VRT",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -1540,60 +1540,60 @@
     "NO": {
       "news": [
         {
-          "title": "C.2 Å lede et Horisont Europa-prosjekt (Trondheim) - Norges forskningsråd",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUm1CS20wXzkyTENuRzNYOFV6TGdTYndveHFDVTFfbUtreTNnUkhSU3VFWE04U0ZVaGRyN1BfSUc3SDR3V3BxLVU3OE04cGM0U0tVMGdLRUNISXA0M3kzUnhHYmVXZWQwU3NtdjhNQmdtVWJZRVNoZkktZV9YaHpyTzBITk5PZ25aMmpxMkRLbw?oc=5",
-          "source": "Norges forskningsråd",
-          "published": "2026-12-15T08:56:00+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Nødvarsel før Norge-kamp i Romania - NRK",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SOUdEZFQxRVkyWU9vTnF1UjJaN1FEN0JXeUhFOHluOUpYVU1xWFRkUVJ5MUpuekpOTk9SbXctb1QwQTluTzhHS2Zhb3BLU3NRdko3YUplVVlXWk9BLXNmbXhkTzVuOFFTU1BBYnBuR3ZfUVFMX1laRzVn?oc=5",
-          "source": "NRK",
-          "published": "2026-12-15T18:45:45+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Begrenser energileddet i nettleien - Regjeringen.no",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdkJrcUNNdzB3YmpubXFNVldURUtBQXl3akFoSXhIeDQwdEpKN2d3WVFpZzJTVGdPcUNMSWtXelhVR0xWb05KcWZLaWNOaVFFZXBiQWVHMVdjLU55SlJvZFFuR1VRMEZQVHBicHo1eE9XMU1oT2pvZHZlREVxZHBMVFpCS2h3RFBiTkRN?oc=5",
+          "title": "G20-toppmøtet: Viktig for å fremme norske interesser - Regjeringen.no",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3EySVVDSjJzM0Y2SnpYaHE3RHBjaFVlZzJvU1VWanItUzB0eDhQbDN1bkg2dHB5aDRHaDN5Nk9JSDZaWVE5ZWJ0VHZqcHNhVWo2YlR4cnFJYmdfUlZEZ2FsNUhSNnlaQTA3SE9NNk5SZWg1MV91WmUybmQtM2VIa2l5SVpxaWJJM1JuY2pJcmNEa25SQlRnMmRoVmxTeXN5dmc?oc=5",
           "source": "Regjeringen.no",
-          "published": "2026-12-15T11:59:54+00:00",
+          "published": "2026-12-15T20:22:16+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "G20峰会：对于促进挪威利益很重要 - Regjeringen.no",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Regjeringen: Foreslår ny lov om investeringskontroll - Finansavisen",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEUyVFRCZGEwaWEzbHhCOHJwVEhsSW9GdVAya1A1d3N1N3ZrR0dLMUpvWG1PYWl3bEpBMmFFd2RkbWl2MWotekMwUEV3RHp1SnZvZnQ5WlZqY0ZMYUY4NDdub1dSLUpjeGhKT1BHS08wenlBY2YxX3d2bFlSYjVJRm9NNTJ5b3FfOVFRb3h6c3ZBYlItRUxGaFRrQlloU0tpUXlFdzFRT2R4Q1U?oc=5",
+          "source": "Finansavisen",
+          "published": "2026-12-16T11:12:50+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "政府：提出新的投资管制法 - Finansavisen",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Bybanen sentrum-Sandviken: Plan- og bygningsetaten har mottatt 300 merknader i saken - Bergen kommune",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSG5USlI1MHplMkIxUTQ4S1lKREpPNGMxeVdqOGFObzV2SnZLbi1VaXJKWmhpOEs2U2dIS1dXMjFYYk5DY2tLajBDdzUyQXlRZUI0NDFKeGZzTTg3WDd5ZjFtOEV6RGE5WVBlNWFxNm40LWhrMjQ3LXNOV3RLd1RzTElLckJpRU9YMXp4VE9SRWxSNGdlUFpmeHlNWjVOU3ZzS2RXdUx2V3BNS3hlQkx6TWdmS1B6TWE0anY4NGNNNTY4SzZRTnFz?oc=5",
+          "source": "Bergen kommune",
+          "published": "2026-12-16T12:18:23+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "Bybanen centrum-Sandviken：规划和建设局已收到 300 条对此案的评论 - 卑尔根市",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "real zaragoza vs barcelona",
+          "title": "mette-marit av norge",
           "url": "https://trends.google.com/trending/rss?geo=NO",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "挪威的梅特·玛丽特",
+          "translation_status": "translated"
         },
         {
-          "title": "thale rushfeldt deila",
+          "title": "kronprinsesse ingrid alexandra",
           "url": "https://trends.google.com/trending/rss?geo=NO",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "英格丽德·亚历山德拉王储妃",
+          "translation_status": "translated"
         },
         {
-          "title": "man city vs bradford city",
+          "title": "patrice evra",
           "url": "https://trends.google.com/trending/rss?geo=NO",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:30:00+00:00",
+          "published": "2026-12-16T11:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "帕特里斯·埃弗拉",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -1794,13 +1794,13 @@
       ],
       "gift_signals": [
         {
-          "title": "Brukte gaver, Brukt | – Å handle julegaver brukt har blitt mindre tabubelagt - Laagendalsposten",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGFGWGZISEJkQkdCQl9RQ3lUUkI2by1lV05fSUZZaVlobWRVb0EzQmtEMVFfTllQOVBWbmdQN1pEdWxhMFFjNm1qcEY1b3R3ajdLRERuZmplZm5KWnpKNDhZbGlFNDZVX2p6dkNHZmhMSHVlOXNQTTNTRXF1bkJSbnRYbURGWEpTQndBWmNYT012SUhfUjRRbDZMLUNDaDQ?oc=5",
-          "source": "Laagendalsposten",
-          "published": "2026-12-07T19:11:15+00:00",
+          "title": "– Det kunne være litt sårt å jobbe jul. Men til gjengjeld fikk jeg raskt min egen «sykehusfamilie» - Sykepleien",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkhSa25MTlRHNjFDeGF3SW9rQ25jLVBYZFJ3M08wazhVdmYxQmZLNl9KQnlfb0NyRk44Q0hMNWREdGFDNXh6dEJqVXRFd1N4Y3JyR0cyaWl5MlkxM2JUTXEzNVJDSFdmR3NXX095ZWdTV3Q0dm5KMkdWaXpHS0RBeXRGNGNhTEJJZEM2QXR1OE1WZzdQMEVhNG00d3hSZFA0U2NacXVmWlE4ZjRMMkZyMXlJTjQ?oc=5",
+          "source": "Sykepleien",
+          "published": "2026-12-11T05:23:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "- 圣诞节工作可能会有点痛苦。但作为回报，我很快就拥有了自己的“医院家庭”——Sykepleien",
+          "translation_status": "translated"
         },
         {
           "title": "Atomizer best i test 2026: kompakte reiseflasker - testix.no",
@@ -1808,8 +1808,8 @@
           "source": "testix.no",
           "published": "2026-12-03T08:00:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2026 年测试最佳雾化器：紧凑型旅行瓶 - testix.no",
+          "translation_status": "translated"
         },
         {
           "title": "Avstøpningssett best i test 2026 - guide til intime kopier - testix.no",
@@ -1817,8 +1817,8 @@
           "source": "testix.no",
           "published": "2026-12-03T08:00:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2026 年测试中最佳选角 - 亲密副本指南 - testix.no",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -1827,60 +1827,60 @@
     "SE": {
       "news": [
         {
-          "title": "Sverige ute ur handbolls-EM efter kryss mot Frankrike - SVT Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQnJ4TGFkV1I2MzJGWXlnY016dVVxNTZzMVZKUTFEdG56NkZCdDVBWHF6eE80bktIOXRpMDd0Zkd1OHJLak9mRTJYbE5DaGpzVlpxYVR1Q2ZOMS1LMVppQzJRRTlWblBLTlRkQTNDcWlYQ0xobWR2LWF6Ujd5VHJFb0R6bjhWLXlXUFpfTlNqZUo?oc=5",
+          "title": "Gasläcka i Vasastan åtgärdad – ingen fara för allmänheten - SVT Nyheter",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm5ibUM2M0IwdDBuSHFHU3JpUW5aeGlSdWdQcXY5RHNYVkFDLTlmcHBfM21iUWM2U1c5VGp5dGN3RnpVWEVsZlpZUWI4RGIxd0ppYmRxdUlIcWRvMTB3N0ZqZjNyWjRCSXhVRFdfMlBESDdrOURHekViTVRrTWJzbDBLbk1NYkt4STJGQ0d5WVlVYW8?oc=5",
           "source": "SVT Nyheter",
-          "published": "2026-12-15T20:02:11+00:00",
+          "published": "2026-12-16T12:01:07+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "瓦萨斯坦煤气泄漏已修复 - 对公众没有危险 - SVT Nyheter",
+          "translation_status": "translated"
         },
         {
-          "title": "Sverige nära jätteskräll – kryss mot Frankrike - Aftonbladet",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHJ2YzBPWVZyTlV4eEQzNEFUNjhxbWFMRFFQMkhYdmktaV9fUzBSblBDblcxLVhLb3lSTkxJN1MyZ1ZBT1ZHWXRsOUV1SFF2UzZxRy1xYXRHbVplNHVHcGlvX3l3UjZqRzNicm45bXRlQ0ZPRV83N0hkdWNKWDBCLU83eHZsX19pM0VDVTFMUU1HWjlIVmdqbQ?oc=5",
+          "title": "Räddningsinsats i Stockholm – gas från källare - Aftonbladet",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zSlVMbVVwYkJrVTg2elYxSDFXTFJwVUxZOWU2cEhiemdWNUxfU3RXUUNnRWJGRWl6eDYxVkRkQWswMzZjWnUxUXM4NTB2cDlPMUZRbGI2T2NrNDllc21VQU5mcTZCTXVBODJSd2FvUk51SjBRQ1lXN21DUQ?oc=5",
           "source": "Aftonbladet",
-          "published": "2026-12-15T18:33:43+00:00",
+          "published": "2026-12-16T09:00:38+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "斯德哥尔摩救援行动 - 来自地下室的天然气 - Aftonbladet",
+          "translation_status": "translated"
         },
         {
-          "title": "Julgransflygningen över Stockholm ställs in – dåligt väder - Sveriges Radio",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGs5NXdvUUVmZm1yaFZkbWdqOTByYUN2eVdmemNzb0dPRWZPTGFYZGd4cGFnTkxuWGhUYVF2YnZSWm1ZcnR3UFphWDAzVTlGVUF4YkxFNGVSLWNHNEgyd2Y5dlh1ektzTW1XeHdaSV8zUkwzbHdSNUJNdHN2YlVvbzJnUFVlOFoxOE12a1lHampnT25pMkp0dA?oc=5",
-          "source": "Sveriges Radio",
-          "published": "2026-12-15T08:37:09+00:00",
+          "title": "Malmö testar sopsaltning och utökar antalet väderstationer - Malmö stad",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUzM0MndHelJJeTl3RWhMNmNWZWgtYmdaalhDeWJZNGRWaG1pYk9NQnR5MzF6VDlpVElEek5HN2NFQ0xyQkNNYk9GYkpzbEU5a2F3aFNOaV9ZSHFlSlMtSU5uUDBJdmNfS2JNeGE1MnJvN2tZSktteTRnNHJtZ1V4ak9MMUp3VGxYQ2d4dlpVQzZRNS1fWVF2dkZxY1RoeFFOdUNVRk5iOXFzVzhlOHVjVHh5NUYzcjYtdDctQQ?oc=5",
+          "source": "Malmö stad",
+          "published": "2026-12-16T07:34:19+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "马尔默测试垃圾加盐并增加气象站数量 - 马尔默市",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "ريال سرقسطة ضد برشلونة",
+          "title": "ida lundgren",
           "url": "https://trends.google.com/trending/rss?geo=SE",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T11:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "艾达·龙格尔",
+          "translation_status": "translated"
         },
         {
-          "title": "archie self",
+          "title": "politik",
           "url": "https://trends.google.com/trending/rss?geo=SE",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T11:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "政策",
+          "translation_status": "translated"
         },
         {
-          "title": "real zaragoza vs barcelona",
+          "title": "lärare",
           "url": "https://trends.google.com/trending/rss?geo=SE",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:30:00+00:00",
+          "published": "2026-12-16T11:20:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "老师",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -2076,8 +2076,8 @@
           "source": "Mynewsdesk",
           "published": "2026-12-09T15:44:45+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "Sunne首个《龙之谷》迷住UF获胜者 - Mynewsdesk",
+          "translation_status": "translated"
         },
         {
           "title": "KRÖNIKA: Julklassikern har svaret på hur du köper en riktigt bra julklapp - Ystads Allehanda",
@@ -2085,8 +2085,8 @@
           "source": "Ystads Allehanda",
           "published": "2026-12-15T05:15:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "CHRONICLE：圣诞经典告诉我们如何购买真正好的圣诞礼物 - Ystads Allehanda",
+          "translation_status": "translated"
         },
         {
           "title": "Fynda julklapparna i antikaffären – så mycket är föremålen värda i dag - Allas",
@@ -2094,8 +2094,8 @@
           "source": "Allas",
           "published": "2026-12-12T11:05:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "在古董店找到圣诞礼物 - 这就是这些物品今天的价值 - 每个人",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -2104,60 +2104,60 @@
     "FI": {
       "news": [
         {
-          "title": "Maahantulorajoitukset vaikuttavat kansainvälisiin tenniskilpailuihin Suomessa – Adeona Helsinki Openia ei järjestetä maaliskuussa - Suomen Tennisliitto",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUkR4SFBhVmFidkE5ZllJek1lUmV6aWY3LWkzS3VSMzA5TVZSeG9MdW9DWjNkeVdOVGlabEJjbGhwOHFtb05VUGw4RVRfLUhRUWJMMER5WDdrMzBFUWtNSDhpb3o4TDhaTTVWTVN1R3l6dFJZZDA3aEs4NmlrRFlOVjNyWDRuNUdCMVFJaEtGZDd5SzJ5QVh6Vm1hQkozM0V3aDFJMDVvVkNjT2h6S1hhSWJsXzRzUnVwRGc4cHBOTDAwRENnUnVRdEFyTWVObEVuR0tPN24wU2dteHRKNnVrM1VWQVhlemJiQlUxaVBWVQ?oc=5",
-          "source": "Suomen Tennisliitto",
-          "published": "2026-12-15T13:28:19+00:00",
+          "title": "SDP:n varapuheenjohtaja Niina Malm: Hallitus taipuu Woltin tahtoon – ihmiset pelinappuloina - Sosialidemokraatit",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVXlXSXVaUm9DSExiSFJycWZMQkhpR0JBZkNPNFZ5cTNRUFZVZDFTWTZ1QnJqVk5HNFpvM1lrMkRJRzcydDVvTjJRZkktLXJvRmdvZXJUc1RpbTFYMWMybHEyRXVkdUdFMzNua2k1Vzl1NVZoaXhYUEVXeE9IbjNOODFVODNRWVcwNDdLa0J0VWZmMEZjZ1JGYl91UnhraWNaY05majBERW8wLWlQN2hsLXBNX09kSkJ6dEE?oc=5",
+          "source": "Sosialidemokraatit",
+          "published": "2026-12-16T09:41:38+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "社会民主党副主席尼娜·马尔姆：政府屈服于沃尔特的意志 - 人民是棋子 - Sosialidemokraatit",
+          "translation_status": "translated"
         },
         {
-          "title": "Rauvolanlahteen laskevalla alueella tehdään lisää tilaa hulevesille - Turku.fi",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUmtmWV80TnByeVFhbnpzcmVFTVNkUWhmTW1yWlROUW15Uzc5UHRRS2poYmJtcEVkWVMtZnRmR3E0LU4wSUZ3RGxDYjBwVE0tRW1aVGpBcHhfdG1XM3d6dDM0RnNIT1BPZnRIYTMzQ0ZYR3haLXpXQW1XTDREaFlKbHRib0ltdHF2S3VkSFZGenZLYnk3Ni1ya0dSbEtGeEpkUlhVUw?oc=5",
-          "source": "Turku.fi",
-          "published": "2026-12-15T12:41:08+00:00",
+          "title": "Akun Tehdas Oy ostaa enemmistön Talo Events Oy:n osakekannasta Tampere-talo Oy:ltä - STT Info",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTDRoc0lybGVLMHBLLXc3ZDVJZU1najgtLW1HZ1Q3YVdNSzFaVERxU0JmSUFhQXE2LW4tbU9PM0FjcTNyZXdWWHRlREVUSndLaWhZc3o1bzY5WTRpY2ZPQnQzWXNQcHJ5WFpvQUhyNUNualJ1OXZUbklTUnF5NG5Dc3Brcnp5dzI1QWQ5R3ltXy1MdDc5RmFoNU1mc3RkYWxTZC1KRHNpX0U2RE1xeWNianBGLWtsS3FQcEQwNWdGUF9oSC1aX0NtendHOEMyNzNmZ3BzOEJlbWRkUThhS3QwRHNUZw?oc=5",
+          "source": "STT Info",
+          "published": "2026-12-16T10:00:07+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "Akun Tehdas Oy 从 Tampere-talo Oy 手中收购 Talo Events Oy 的大部分股本 - STT Info",
+          "translation_status": "translated"
         },
         {
-          "title": "Selviytyjät Suomi -voittaja kuumensi tunteet - Iltalehti",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdFkwT0hPaTR5RWxqLUF1SVJuLS1LVlVxZG5ZZ0cxX1VFbHFKZVVIVXNpV184eDJuLTJ4S2hCWUQtZnZMdTVxUC1DQWVHd0ZYVWZ1X3M3U1d4UWtxZDI3X3E3Q1hqTXZtVkRMNnQtaXQ2bW5EZ0p1Vnloekxxbm1NY0Rn?oc=5",
-          "source": "Iltalehti",
-          "published": "2026-12-15T20:19:52+00:00",
+          "title": "Helsinki-Vantaalta aukeaa uusi reittilentoyhteys Kroatian Pulaan - Finavia",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHY1OGNaZlNzRHVmMXdVam5rbkRLcmFyM1pSWUlkV1JaMzJ4ZWpvMnhnNjFfLXdneElmd0hvZzJyNzJsNUpIUEY1WHRGdk1FckpRbWJTQ3VJSUNXNk1PX1dITlUtV2VjYWFBdkFUUEp4RVNybFMtQjlQR2tzdDlYWkljaTlqbEsxaGtIcDhLYTV4V1djNjB5d0ZEaTNYaGlkLVAyWTdfRUNJOXI4MVpJUV9mZ2xDeDJBWVRuNA?oc=5",
+          "source": "Finavia",
+          "published": "2026-12-16T08:10:00+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "赫尔辛基-万塔飞往克罗地亚普拉的新定期航班 - Finavia 开通",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "man city vs bradford city",
+          "title": "jokerit",
           "url": "https://trends.google.com/trending/rss?geo=FI",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:10:00+00:00",
+          "published": "2026-12-16T12:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "小丑",
+          "translation_status": "translated"
         },
         {
-          "title": "pankki",
+          "title": "kuitupuu",
           "url": "https://trends.google.com/trending/rss?geo=FI",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:40:00+00:00",
+          "published": "2026-12-16T12:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "纸浆木材",
+          "translation_status": "translated"
         },
         {
-          "title": "real zaragoza – barcelona",
+          "title": "sebastian repo",
           "url": "https://trends.google.com/trending/rss?geo=FI",
           "source": "trends.google.com",
-          "published": "2026-12-15T19:30:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "塞巴斯蒂安的仓库",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -2353,60 +2353,60 @@
     "PL": {
       "news": [
         {
-          "title": "Pierwsze takie zaproszenie w historii. Co może zyskać Polska? - TVN24",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2RTaVFmbEk3ajlDSTUycXVTSElfQmFiSk4wUi0yTm44TF9fYjduajlGejktek90MmlWOHJwMjNCbldFZkhpb3plTjVFSXRveHdyVnROeURubndNVWpKUW5hRk9XMmxOZlhMRHNYWU81T0UyUHdaZVBSai1BVFhBSVhtc3RmNEhGbnhjWFF0Ujc?oc=5",
+          "title": "Polska w strefie euro? Resort finansów komentuje - TVN24",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVpweG4zRHJ0b3J6OXlZNXI2VWQyeC1wSHZaYmkyeTl2bmZzM2R5MWVKVEkyZEJSZGpRY0JwbU9CVFFzRDdzN282aWxCQ0NvUzZtczNZNEpRaUdGQUk0TDFHczc4cXFwd09OR1liODdqQ1FpV1Z1cTFHNDhUeGZtNnFHYmFQNVA1TFN5NGE5OTVRRFhNNWlsdk9yY3lyUQ?oc=5",
           "source": "TVN24",
-          "published": "2026-12-15T13:21:22+00:00",
+          "published": "2026-12-16T09:01:07+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "波兰属于欧元区吗？财政部评论 - TVN24",
+          "translation_status": "translated"
         },
         {
-          "title": "Legia Warszawa – Cibona [NA ŻYWO]. Oglądaj mecz Ligi Mistrzów koszykarzy w TVP! - sport.tvp.pl",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS19zRlZEYUVTc29WVGFyZXM3M21HYVpvRTRkNjItRHNzRFFKUmp3WDg2aTVzMHZqQWZtVEFNckpselVJU0ZiSno2bGtWSG9iam5NOVBQcm0zSFR5Y1JyMzJRUjlrM2FZeDh5OENPbUZnRHdRd1g5SFN4blFRaGx5aDdFeGl3cEdiSWloZ3VpNGdpNjctN3hBbi1JUUJ2ZHlNaUZvaE42R3Z4SFRqbTIyeUlwYVZBUmRoVG81bFFtdXRvUjJ2Zjk3dlhPOVNiLUpuSnMycWZna1IwUQ?oc=5",
-          "source": "sport.tvp.pl",
-          "published": "2026-12-15T17:29:50+00:00",
+          "title": "Awans do lotniczej Ligi Mistrzów. Pod Rzeszowem powstaną kluczowe części silników - Rzeczpospolita",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY09oTmVYaDJveEVqUk5CQzh2MkFJNklDUGhoQzNNSkpNMXlyMXlpUmduUjVPZHdDdmhpU2tqOE1wN2F2enZQblBBb3QxM3V5bXNjYnNzOEVrUjE4M0M4eEIyczh4cGgzNmt4TGFPUjlHUmNacEExb0U0RUVEV2s3QnplRjdfVnFsd2kxMGlfLXpBYXhtYUxhQTNkWE5DOUVkTk82VkdCZm5jQTd0Y0pnQnlYMzFLZ2x5YVpkSTloNkNrbVVKSGVJeEJZYlVhRktRV00w?oc=5",
+          "source": "Rzeczpospolita",
+          "published": "2026-12-16T04:07:00+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "晋级航空冠军联赛。关键发动机零件将在热舒夫附近制造 - Rzeczpospolita",
+          "translation_status": "translated"
         },
         {
-          "title": "Kobieta oblana nieznaną substancją w Krakowie. Policja szuka sprawcy - Interia Wydarzenia",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXE0bk14OTlCOHVtVXZZTlZFSWZfRXZ1TVU1SzVBSHpVb1JuUUx2TkpQanlaa0RBem5ILWRyT0t1MnBfQ0RPTFlkRzhhMGlHNkZKeldmNjdpNFpvWDczQzN2b0tBMUU3V0JSRjRpREMyckNCUG9TbXFXUk1EMGl2ejlsNFM5aFBQUzlnQXRSZVBDMDZaY0U0dnFXS2NwU0U4MmswNzRBVmFSZXRuNVl5OW1OS0M?oc=5",
-          "source": "Interia Wydarzenia",
-          "published": "2026-12-15T12:31:46+00:00",
+          "title": "Nowy lider w Ekstraklasie. Wisła Kraków przebiła wszystkich. Padł rekord - Interia Sport",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd3MyUUEtR2VRa19xM2N1VURXVkFRRmNybHBBVjQxUXBNOUJ3eWVyNEVHX0Q3RWtJOXU1Q1VQVkl1M3VKVFk0YWlDMTg4d1d4aGV2eHRKenRNcl82Z0ZlbThqS2tjcHhhZjZPbmpSTTUwcVlZS2RTYWxVT1FwcG56dm1DcG1LMEppQzhuYmEzc0FNV3pzWjhYN21icTdGdXo4ZFdsRjNPRHgtRVV4MG5TaW8zb3lyQUVPcDRaMm5BNzZXWUZERHc?oc=5",
+          "source": "Interia Sport",
+          "published": "2026-12-16T04:20:04+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "Ekstraklasa 的新领导人。维斯拉·克拉科夫的表现优于所有人。一项记录被打破 - Interia Sport",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "biedronka przed swietami",
+          "title": "jarosław olechowski",
           "url": "https://trends.google.com/trending/rss?geo=PL",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:10:00+00:00",
+          "published": "2026-12-16T12:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "雅罗斯瓦夫·奥莱霍夫斯基",
+          "translation_status": "translated"
         },
         {
-          "title": "eleven sports",
+          "title": "władysław kosiniak-kamysz",
           "url": "https://trends.google.com/trending/rss?geo=PL",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T11:40:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "瓦迪斯瓦夫·科西尼亚克-卡梅什",
+          "translation_status": "translated"
         },
         {
-          "title": "archie self",
+          "title": "michał połuboczek",
           "url": "https://trends.google.com/trending/rss?geo=PL",
           "source": "trends.google.com",
-          "published": "2026-12-15T20:00:00+00:00",
+          "published": "2026-12-16T11:30:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "米哈乌·波乌博切克",
+          "translation_status": "translated"
         }
       ],
       "products": [
