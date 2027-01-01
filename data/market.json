@@ -1,63 +1,63 @@
 {
-  "updated_at": "2026-12-31T07:56:21.025836+00:00",
+  "updated_at": "2027-01-01T08:14:13.085472+00:00",
   "countries": {
     "DE": {
       "news": [
         {
-          "title": "Berlin: Berlin-Lichtenberg: Polizei räumt mit Feuerwerk vollgestopfte Halle - tagesschau.de",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS0x0aGp1VGFzYlpYMmpSRHd3ZHRQbHdCbFp5MnpYaVB2NzBkc0wya1gxOGVWMzNHbV93a1ZZdmV1OHhQc3E5bzBuNVZ2bzhmNVZTQXp6ZmRFNGpQTkw3a0RDelVCbUN0RFh6ci1rUXZBbm5tUkZ2S2JGV2Yta21Yb280ejNnVTlmYXcyRWJnalVvUnBTSG5BbFVPQ29nY3VLNG4wZlVxUEtka184VnVYTWU5OVlFQl9JWTQ3S056WU5jTnltWkpQbQ?oc=5",
-          "source": "tagesschau.de",
-          "published": "2026-12-30T21:46:00+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Regierungsbildung in Berlin: Noch keine vollständige Einigung bei Koalitionsverhandlungen in Berlin - DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVnVObjZmUVdRbHNrRG84Ni0yQ25nZG9NNFEwLWpIazRVeThaOXdaSGZGWHlKc2NCdUV3MURzLXRMRUdCR0ZOdkVGT2ViYlkyWnRZNzA2WGhPM3B6Y1k4U2JnUEY1TkpzR1gyQmt0ODJkQ1BuRm9pSmx6YUh1U1dkX3NjaVJwQUUzQkM3eGdUdnhnYll6TFNjSkJCMA?oc=5",
-          "source": "DIE ZEIT",
-          "published": "2026-12-30T17:45:24+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Hamburg ist das Bundesland mit den wenigsten Sonnenstunden und dem zweitmeisten Regen - NDR.de",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb2d2UWh5c2V5WGJlUjVKa29saFNIM3NhekZaSFRDN25hdklodHY0VkNISld5WDc5NlpBQ0hMQzBCNnNESEszZHZZNUIwclBYcWlEYi1nbGFUMkdZQzVDdFRiY2x0MGY1dHZ2OVA4Vi1NMjU2LWw2QVRraE4xczFSbXBOczVkRHQ2ZnN3NmtZWkkwNXNGM2JDaXRYaVlxS0hCWXFpamw3M000eVljOW5QaQ?oc=5",
+          "title": "Hamburgs Silvesternacht: Über 1.200 Einsätze, Böllerwürfe auf Polizei und ein verletzter 20-Jähriger - NDR.de",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQnRZNnJhMmpJejJXRzdKVlpjeU50Q1ZiazhkTVhUSENtSFNzd01jSWRoTTlqQnRWcjVHNTF1dXpleXBZbzRBMjhqeEhnV2dLN1RNM3ZuWkpwelZqOGVPMnRtYW1PVVJPa1NwZTh0N1diOExsMDNwQnNpRzNhM2g2UDdiXzYwVUZWUHZPbDREekZiUF96M3JidlY3VUR4Q0lNZVp6U21jVEFJNkxYR2d4TVpuUFZUc25H?oc=5",
           "source": "NDR.de",
-          "published": "2026-12-30T16:05:58+00:00",
+          "published": "2027-01-01T07:42:27+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "汉堡跨年夜：超过 1,200 次任务，向警察投掷鞭炮，一名 20 岁少年受伤 - NDR.de",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Silvester in Deutschland: Feuerwerk und Zwischenfälle zum Jahreswechsel 2027 - Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdm9HUXoxblZPLVF0d05qZG90YjNUZEQ5cmFDZVpjTU1rSGR0ZV9FRWxCLW1Kb3BtR1FUWDRLU2h0WE5GM2VPNnQtZEdZb0R2NW8zTk5hMWowZUp1MTNBbVJCejMzN1ZWOW40eTdaSEtHdE42Vkd2aVB3WXEyTEtRSGR5T3A3eE5XcVdaczN4bzd4SmxFSmlTRWEtOVUtZDVCLUJZdDh5bDRibHAxRUtDTnRxRHRyNjNnSWE2Um8zMW9NUE5tSkxUX19jc3Y0S2hoS29sT3VUeDgxV2RvLUVNTw?oc=5",
+          "source": "Spiegel",
+          "published": "2027-01-01T02:26:00+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "德国跨年夜：2027 年之际的烟花和事件 - Spiegel",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Silvester in Deutschland: Mann stirbt durch Feuerwerksunfall - ZDFheute",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS2FoZU43aGRBZml2bE1meGNJbWxHLXBKUWxtVWVqRXVwZHR5cnFDcWYyZnN1eFFvbnR3Q1RqN0x3UURUdlpEWnZrYnJURlNWV1h0eDNIV1hJNnpscXp6Ym1tUC1pOHdGSV94OG9HajRLYkMyZWw4NUZoRWt6WjJHRjRR?oc=5",
+          "source": "ZDFheute",
+          "published": "2026-12-31T23:47:29+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "德国除夕夜：一名男子在烟花事故中死亡 - ZDFheute",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "peter walker",
+          "title": "ilia malinin",
           "url": "https://trends.google.com/trending/rss?geo=DE",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "伊利亚·马里宁",
+          "translation_status": "translated"
         },
         {
-          "title": "serhou guirassy",
+          "title": "das neinhorn film",
           "url": "https://trends.google.com/trending/rss?geo=DE",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "诺霍恩电影",
+          "translation_status": "translated"
         },
         {
-          "title": "disney+",
+          "title": "ukraine",
           "url": "https://trends.google.com/trending/rss?geo=DE",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T07:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "乌克兰",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -298,8 +298,8 @@
           "source": "Watson.de",
           "published": "2026-12-25T09:03:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "个性化礼品无法退货？这就是买家如何拿回退款的方式 - Watson.de",
+          "translation_status": "translated"
         },
         {
           "title": "Nach Weihnachten: Was beim Umtausch von Geschenken gilt - RP Online",
@@ -307,8 +307,8 @@
           "source": "RP Online",
           "published": "2026-12-26T11:24:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "圣诞节后：交换礼物时适用的规定 - RP Online",
+          "translation_status": "translated"
         },
         {
           "title": "Geschenke umtauschen: Für viele zählt der Montag - AktienCheck.de",
@@ -316,8 +316,8 @@
           "source": "AktienCheck.de",
           "published": "2026-12-26T15:37:29+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "交换礼物：对于许多人来说，周一很重要 - AktienCheck.de",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -326,60 +326,60 @@
     "FR": {
       "news": [
         {
-          "title": "« Il me tardait de revenir à la vraie vie » : Sabrina Roubache claque la porte du gouvernement - Le Parisien",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeTdReVBhMUk0cXF0Sm9JQUlsYTZ6ZU4wd29TTTBaMHJabFpFTXV3UnhLemdCV3JjTzRPckJaYjBJNTRLUmhrOWxmTkV1RVRYOVFUZk9rckkyR2NMcXBLSWFkTk5qOHNtVlh4ZTJvazdLclpnMTFVdHZtTzFacTRwa2FiZ0kxbTBLVmVkbkxuOG9JR1drTTA1Vkpob2F2dTU3SEVqZ0djazhDcXZ6ak1IQ0VoMTNBTV84SUdPUnlyV3M2ZW5MME8xRmJScmJwRFpOdnZDNGxzSVZwWHVkT3AycTloSm9Gc2QtTW93NzZXczhUYkFiQ01yUVlR?oc=5",
-          "source": "Le Parisien",
-          "published": "2026-12-30T20:18:54+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
           "title": "Assistez au feu d’artifice du 31 décembre sur les Champs-Élysées - Ville de Paris",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXZ1cVp5alF1aC1zaUdWZno1WHNscy1RRHRCYVBjLUZUQ2R0Y0s0MDk1ZlUxRlc0TXViQWlyLW5tdE1LRWpUeVdMZHNXRXBqV3lWOHFkaWN3ZjduWTNtVGpIb09POTczYk1VbmFmSFJ5REg0aUQ4UmpaTzdWWFJGZnE3QjB0enpDQ2N3blBR?oc=5",
           "source": "Ville de Paris",
-          "published": "2026-12-31T04:39:40+00:00",
+          "published": "2026-12-31T22:44:21+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "12 月 31 日在香榭丽舍大街观看烟花 - 巴黎市",
+          "translation_status": "translated"
         },
         {
-          "title": "Prix de l'électricité ce 30 décembre : le marché de gros bondit de 34,9 % par rapport à la veille - Selectra",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rWGN6ZXZOVXlwdUhJM2kwOXNKX2d3cFlnVUNJRmdjR0lCRG92RGhNbEQ4bm8tRzA5aXoyanJVTEJhNG40YWw3am40bkxTNkh3T2E3UjYtS1pqU0ZfUG9CNmNqNU8xbGpLR2ZIUWxDUnRwa0c4NTA4?oc=5",
-          "source": "Selectra",
-          "published": "2026-12-31T05:27:33+00:00",
+          "title": "Aucun TER ne circulera sur plusieurs lignes des Hauts-de-France, ce 1er janvier 2027 : une mesure \"en prévision du passage de la tempête Eric\" - France 3 Régions",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZm5nNnJtZFkwMGdXbUZQdFd3SVhnY3B0SXhRN1VZV1dMVDZ5MHZYamlBaFV1ZjJub0pfYnd4U0pRQjBPY1hITEZQQ3dGYURHcGlhemhCTkxLdmpoTnZSWDEzdXMzWkxrU1YwaEpGQzNxSWlWYnZ0QzdScC1ZUFYwaXNpamJqZjg3RS1ucEZRRFFVSzl3Ymt6LTZVZGZHeVp5VDdiMWkxQUdFSnEyckE2bVhvclgtM0RQYkNnQTFTX3JnNWx6RWkzODlLUjNsUFR3YXdiZG5ob1h1Rk5mWHYwT2ZlMzRiRmV5ZklDVzVyMjhMdXFoRmFkVEVJX3ppU1JhYS1iWVdXaU9FeUdTVWVMdTBaT1hwM2JOdmQ4b29aVkYxY011ZjBpaDl3bXZudkZlNWZV?oc=5",
+          "source": "France 3 Régions",
+          "published": "2027-01-01T06:24:35+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2027 年 1 月 1 日起，上法兰西省的多条线路将不再运行 TER：“因预计埃里克风暴即将来临”而采取的措施 - France 3 Regions",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Grâce aux bonnes vibrations, les bulles deviennent inéclatables - Radio France",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUt5WjNxckJDS1JFQ3QwRDZ2M0xSckNfSlBuWEFPTHo0dGRCNjVRZmVJeEFjN1g4Z1pwal9XWEtJQ1l5WGczVEM5U1lLUmUtcWxnZ2dOSG1sR2ZNQmJlanBWRUs4MlpfdEhpb1J0TnRnQjh3UVZqYkVpSVVBNXF3bzdhREVGQnBlMElFZlA4XzMzT1FVV0Q4dWhkdkgtYjc4YWgwaHkwYVpYX1JQdVpQN3gyMlhHeFhSR253azFBZ2NMSE9iR0s0NVcycFBya3c?oc=5",
+          "source": "Radio France",
+          "published": "2027-01-01T05:54:00+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "由于良好的振动，气泡变得坚不可摧 - 法国广播电台",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "elon musk",
+          "title": "déviation",
           "url": "https://trends.google.com/trending/rss?geo=FR",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "車輛改道",
+          "translation_status": "translated"
         },
         {
-          "title": "faitout maouassa",
+          "title": "demain nous appartient du 1 janvier 2027",
           "url": "https://trends.google.com/trending/rss?geo=FR",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2027年1月1日起明天属于我们",
+          "translation_status": "translated"
         },
         {
-          "title": "administration fiscale",
+          "title": "from",
           "url": "https://trends.google.com/trending/rss?geo=FR",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:30:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "从",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -616,8 +616,8 @@
           "source": "Formula 1",
           "published": "2026-12-25T08:48:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "诺里斯、维斯塔潘、阿隆索等人：F1 的 10 件最佳秘密圣诞老人礼物 - 一级方程式赛车",
+          "translation_status": "translated"
         },
         {
           "title": "Noël : la famille Kardashian-Jenner est fière d'utiliser des papiers cadeaux personnalisés - CNews",
@@ -625,8 +625,8 @@
           "source": "CNews",
           "published": "2026-12-25T06:15:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "圣诞节：卡戴珊-詹纳家族自豪地使用个性化礼品包装 - CNews",
+          "translation_status": "translated"
         },
         {
           "title": "Arbre de Noël : une soirée magique pour les enfants de l'École Noir&Blanc et des Enfants de la Balle - Angers SCO",
@@ -634,8 +634,8 @@
           "source": "Angers SCO",
           "published": "2026-12-18T16:49:14+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "圣诞树：Noir&Blanc 学校和 Enfants de la Balle 孩子们的神奇之夜 - Angers SCO",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -644,60 +644,60 @@
     "ES": {
       "news": [
         {
-          "title": "El Real Madrid llevará a cabo hoy un entrenamiento a puerta abierta para los socios - Real Madrid CF | Web Oficial",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWmlJZnRMM21KSjBveXVHZ0dLbFFELVNtM1lLWXhJUmREcHg2UzJpUE01a1VPbkMzNEFFUTF4WkxjYTlQeDRTd1ZkYjlnNjNja3ZHczhEaTZNV3pHcWpSRGh4SjJMcHBOdjRmbWFWLUFqaGtrTHBpemk1TnJBbzE2NzJ2eTl4TFlGMnVNS3hqZ0ZuV1RtNEw0ZVR6ZUw1Qk45SktneW9qdzFUSklTYUNmOEYzU0pNT1JudzRLUkNBUnpSVHRzR002c2xRVlIzYUlnaVc1T0hFN28xTE1pcExMU2M2SnE2ZWxIZjlRSEF2MkhKbWZXNURaUm81QjRnV2Fx?oc=5",
+          "title": "Comunicado Oficial: JJ Gabriel - Real Madrid CF | Web Oficial",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVNObDY3My1XV2c1R0RsenB1ZWxJbWQ0RlFEb2pNUUFMRUY0aVpHVE5KcmMxaUk4NGpuN1pCbzV5UDlWbVlZSmdHT0FId0RrbEtOZDJPbnU4WmkwaTZpdXdiUUNVUWVnYkRsekhKTThPSlh4eTdISmNmUkppUDRjSkJmNkRHdXRDa1JaVEsweHBmQW9LLUoySTZ5U2g5bDBz?oc=5",
           "source": "Real Madrid CF | Web Oficial",
-          "published": "2026-12-31T05:57:17+00:00",
+          "published": "2026-12-31T16:28:00+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "官方声明：JJ 加布里埃尔 - 皇家马德里 |官方网站",
+          "translation_status": "translated"
         },
         {
-          "title": "El Valencia CF sigue peleando el fichaje de Dovbyk - Plaza Deportiva",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3k0eEV3d3FSNDBVazlmY0NLNGo1c2Z1eU1nN3R5LW5ObFZmTTNRR1FvS2dFZXZmaTFUejMzWmVqa1Z5NWVXZW81N0xOckNQWjB4Wm5XWG1fRm9PWW1ReHpxOHRQWGpyOVh4N3FaaDd1R1k2WmVBdlNMLWM1ZmhxSW9BSGkwQkhUZ3RXNFFocXRtOFRNV1pfMEQ5M2U5a1M2SlpnUGtKNXYtSXQzTTQtSGlPNXlReFFH?oc=5",
-          "source": "Plaza Deportiva",
-          "published": "2026-12-31T05:02:11+00:00",
+          "title": "Radiografía de los homicidios en Madrid: un 21% más de crímenes, tres de cada cuatro esclarecidos y el doble de asesinatos machistas - El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCc2toR2I5SjltdjhIb3QtcTZpYmZlRFpJeW5Lb1VMMWtodzN6SnRNM2pKN2hiVmQ1QkJCZjIwLWVfWV9RM0NSMTF4NUZwQ3cwTXZ5eXpicEZCb1VIeENPUzkyRHdVS040WjJxRlVuOWswZW9IWGhhY3hn0gF6QVVfeXFMT2JaZHIxTHJNNjF2QkNMVDBUb3dBdnNqUzNBOEpvWVB2SUhSYnJCX2JUc1N1R2FZT2NvRUpWY1plRm9lZDlWSDE5N3NyNmNKY1hDTDVHU1dINVQ1djVKUGE4bVdUYUJLYUhxemNCV3FXUkhIb2JjMlFzdEE?oc=5",
+          "source": "El Mundo",
+          "published": "2027-01-01T02:06:49+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "马德里凶杀案 X 光检查：犯罪率增加 21%，四分之三已破获，性别歧视谋杀案数量增加一倍 - El Mundo",
+          "translation_status": "translated"
         },
         {
-          "title": "Cabalgatas de Reyes 2027 en Madrid: fechas, horarios, recorridos y programación por distritos - Diario del Ayuntamiento de Madrid",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OZlg4QjdnQkRPRTlrRTdzTkdVM0xxQWZHZGFVUHdOY1VnMFRUYkdyaHhpTGRLVDl2aGN1MUZCY0x6VTU5WnM1bEJKbHMwbnNVb2F2Y0FVeFZod1RERk1rUDRHQl95dUxfR0ZpcTFlUHEyZG1TN3o3RlRR?oc=5",
-          "source": "Diario del Ayuntamiento de Madrid",
-          "published": "2026-12-30T20:41:21+00:00",
+          "title": "Nota informativa: entradas Sporting-FC Barcelona - Real Sporting",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTEJ6NnB0d0JiUTZBamw4dHEzY04xVnNDeDVYNmU4ckRxd2pKX1hkZzlBS2tNYTRIUDdnWjRHRi05TlJXaDZxUUpaVGFqZFdoajluTGUyWGZPdFF6MkFCRTlxeDduOTZVbTBOQnQ3VEFZS1VjamFJWG1NbU9wV3Zid1hjRjN1OGVzMFJZOGZB?oc=5",
+          "source": "Real Sporting",
+          "published": "2026-12-31T18:47:03+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "信息说明：门票 里斯本竞技-巴塞罗那足球俱乐部 - 皇家竞技",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "mar menor",
+          "title": "fuego",
           "url": "https://trends.google.com/trending/rss?geo=ES",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:30:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "火",
+          "translation_status": "translated"
         },
         {
-          "title": "segismundo garcía",
+          "title": "donald tusk",
           "url": "https://trends.google.com/trending/rss?geo=ES",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:20:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "唐纳德·图斯克",
+          "translation_status": "translated"
         },
         {
-          "title": "cantante",
+          "title": "andrea bocelli",
           "url": "https://trends.google.com/trending/rss?geo=ES",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:20:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "安德烈·波切利",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -926,31 +926,31 @@
       ],
       "gift_signals": [
         {
-          "title": "Qué regalar en Navidad 2026; Ideas de regalos originales y personalizados - Antena 3 Noticias",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM0VOcnVTb09QemZXSm9pNDhWS2ZKc214SnpqREQwWXJFZ2MxdWRJSFNMYm1pZE5sd0FjSWVWUG5PRHhLTG4tbmVlOEJSeU1VajVHc25ySmt5LVprbi02cmdjSmhmTXB6blZ0M0FqbXRLLXlPX2l1SGVlaUVseWRqZjdrMzczZXdjdUxrR0ZPaXVod09UVmZfX08tUTdxNTJXMl9Cczc0V1lHOFRSZm0zUXM4emZkUXBwdHR1d3RsUmhIVkxCV0NGSG9ub0J0elVQdl9ZVzNqN0RJRmPSAdsBQVVfeXFMTjVwYTNhRzlFR0dTRl9TemotVk05YlhmWkNuM0QxRFM2RDV3NEFrOFp0elhBbnhxOTlfdTRGV0tCZl9rZEM4OGdBWmRUV2ZxdEZsNy1VakVKVHNuSHk0MzlBY25NQTNZYXFMbkRKVkdWT09UUWFyZ0RrUGxoUXRsS2xNSjNnbXpzS1JPekNBVTZ0TXB0XzB3MkRjSlVyazZTY1F1b29IeUY0UE5Qbk10ZlEzSGo3SGhva2JzeFBKSTJ6Z0FvTGpoT0FWV29lVF9mdmF2LTNjZXFtX0NJ?oc=5",
-          "source": "Antena 3 Noticias",
-          "published": "2026-12-18T08:00:00+00:00",
-          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Por qué crece el negocio de los regalos personalizados en Europa - Actualidad Castellón",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGI4N2JMZ3pJUzVyRFpqMk14NWwxRlpOQkVOZmJzTHJGelBsSEJQVTlaRW8xQ3d3d2NFLVM0VW9YMnJRY0NYWVBWem9sVDEzTW05TXhKQy0wbzRjTnBRb2JLWW9FTUJXN0wtTGZwWWtYcS1fTXJIZXd3S0pkUWhUeUsyZ0Y5Zw?oc=5",
-          "source": "Actualidad Castellón",
-          "published": "2026-12-30T07:15:40+00:00",
-          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
           "title": "RITMOS, el estudio creativo de Benavente que transforma los regalos en recuerdos - Benavente Digital",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUZYZlp4WnpUczQ4bUh2STM3QmRhYU9Nc19Eam8xVW5ITnVmZ2t5V1VSaHBUdHgzZFE1QjZqenlDMFYxYnhua0hadVVLcWtKSWhQYURlZjR2QVV1cEpwUmtWbEhTdnZsU2htYkNXUjZIdkR6R21SR0h5a1JTWFVSMTZxVnZ6U3NtQ2ZBb0llLWlrUzg3bWgxZGV5STBib19PMGJDODRn?oc=5",
           "source": "Benavente Digital",
           "published": "2026-12-28T13:40:29+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "RITMOS，位于贝纳文特的创意工作室，将礼物转化为回忆 - Benavente Digital",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Navidad sin desperdicio: Greenpeace invita a transformar materiales reciclados en regalos con propósito - Greenpeace",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdkQ0LTNOUnpzbnJqX3JhbkRyc2ZmQnJkWEdCLVFOd19hWUFSZTN2VEFpUkxRY2tTYUtoUFVXVW9KazlIdnFHcEd6cHRyUm5maXowVzF6eGJIY2t5U3BfLW84RV9nR2x6T0JpRjZzOGVsX1M5a2N0RWlKZm9PcXNoREhGR3FjSmk4UWp2OHVyWVpNemhPM2dMc0FvVGhfaFVJVVU5QWlGXzRKSUJ6QnRRQVV5bThHWWFIMXZRRnEzbG15STF2eTFkUWpkRTIyTTNnRHlFYjY0YVk0QWlYMzQ2SXh6Z0tXS3NkVmhmcS1TUVhydlFGSG5mTWRlXzBKd2c?oc=5",
+          "source": "Greenpeace",
+          "published": "2026-12-18T20:45:58+00:00",
+          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
+          "title_zh": "无浪费的圣诞节：绿色和平邀请您将回收材料转化为有目的的礼物 - Greenpeace",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Tini Stoessel y Rodrigo De Paul sorprendieron a unos 300 invitados con regalos personalizados en su boda: el particular detalle de las remeras - Canal26",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNdjJhTHBlWXBSUVFnMUZCeERjUmVMNlFCaXE2ajFEdERDZ3lYMURfODJyMGhqUWF0UXhTZDRBd0c1TVdSdDl3RHJTVjJZS041RmtEazc0VGs0NTFnMnhvSDE4VmhUeUowYXpZcDd5eWdiOGhNRTd3YnludXdXQjIwVmppZHZWUW1lVmk5S0E3Z181c3FMbXF0OGYyVlNJdEtSQWVPaUdlOHlvZGF2TTlDM0RWSDVNeWt5UElsRkpFWjFPMXMwNm9MbDJEcHZmTlRGZWRCczdoVGVoRWRlUTNaNjlrM25RSEt2bEtOSlFST2UzYWJfejZHeHZ1N2tzM0tzcUVYMHM1SkZrZjJMcEx4UndlZW8xSGJGRUE?oc=5",
+          "source": "Canal26",
+          "published": "2026-12-20T08:00:00+00:00",
+          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
+          "title_zh": "Tini Stoessel 和 Rodrigo De Paul 在婚礼上为约 300 名宾客带来了个性化礼物：T 恤的特殊细节 - Canal26",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -959,60 +959,60 @@
     "IT": {
       "news": [
         {
-          "title": "Sito Istituzionale | Il 31 dicembre torna la “We Run Rome”, XV edizione - Roma Capitale",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2FaX0VzTEpkZEZ3S1A0anhsZncxc0otSUJuSG1rbFpOYm5mczFJT1FnbDRmOXpvQjNhaU9NRnAyZDhRQnpfckNWZE95YU0wVE9mYnlSMTJEUkVqeDVFbkVlMWRHRzNGM0hEVjg3a2NQekJqUTRvaDRXRm1IbXFyT1ZXT0t5X0dh?oc=5",
-          "source": "Roma Capitale",
-          "published": "2026-12-31T06:09:10+00:00",
+          "title": "Venerdì 1° gennaio 2027 Apertura straordinaria diurna al Palazzo Reale di Napoli - Palazzo Reale di Napoli",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXFxMEFjY2ZxUlVZZFZYMHRSa3NFR3hQZjhpQ1NXR2xVd2kyeTM0OGZRckhwV2J0MXBBMDFNc3FQaV9PS190emV1WkJwV2ZSdVMxVmkxZVA3M1ZINV9OTHRNSDBld1NuS21PTWhKdDk0LVJhS09fMUwzQUwzQUduR0MxWXExQVI4cDhfSjc2REUzbXZsNUJrM08zVXhWQnBWVTV1U0ozdm1vV2MtMDh1allmY29FQ25yNjkwUw?oc=5",
+          "source": "Palazzo Reale di Napoli",
+          "published": "2027-01-01T05:52:10+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2027 年 1 月 1 日星期五 那不勒斯皇宫白天特别开幕 - 那不勒斯皇宫",
+          "translation_status": "translated"
         },
         {
-          "title": "ICE Hockey League: il Bolzano vince il derby con il Milano HC 4-2 e resta in vetta da solo. Val Pusteria superato 5-2 dai Pioneers Voralberg - Italia Hockey",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcDdPZHpxTHFlN2hLTEtYdGdfYVVaa0NydU0tTTdwV2VFTkhaX1dlNGZqZkhqOVpDQV8zT0ViMlFOTjNoWXpqVHktZ0t4WFZqWTZUQktsNXhVWjhLaGVYVlZnU1daa09YNi13T0hPNVNzYlM2eGJhei1EQWs4aEJmWnBUS3ZsVmROYk5zb3lDazhSZ0dxME9udGpFb1dYZEpPeVZZalRuemxZMGRZNS1YWXp2SEFxQVUyZ1dnN2U4ZFRFMmhYWmdQYWZpMGZadFFKTFo5VUdEUVFKNzNPYU1rTW1TSzhRMTJVU1U5Vi14ZjVnamJ4dFlvb2hYV0x5OG9pd3c?oc=5",
-          "source": "Italia Hockey",
-          "published": "2026-12-31T00:35:46+00:00",
+          "title": "Botti, a Napoli 18enne ferita da petardi. Bimba ferita da proiettile vagante - Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jT1ZzX2JURHlxYl85YzhCRnN3Y1ZJVFFWaUYxeXVIejIySUtSMy1mYVNSQnd0VHl4UTl2YTZ4NVBNbWEzb013MEdjc1duU2ZubVhBRnN4aWhZVU4xVXVXLXlQd0p3SVIzTU1wek5PMkZISXFFZ0VVU0t3?oc=5",
+          "source": "Sky TG24",
+          "published": "2027-01-01T06:37:45+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "18岁的博蒂在那不勒斯被鞭炮炸伤。小女孩被流弹击伤 - Sky TG24",
+          "translation_status": "translated"
         },
         {
-          "title": "Capodanno. A Milano botti e petardi vietati vicino a persone, animali e luoghi sensibili - Comune di Milano",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEZYM2I1Nmwza3JFUXdYV21HWU9nODZITjZSUE1iNTZwSmFia3lfTkhia3RFS2dacEhnMGc3S0dvLTNEbzJYbi1sTGQzRW5qLWdBeFBGNU5va2psYnJaOXB0OWxwVDNaVFhaVzg3aHFDUXJUcGxuM0FadHZaNzZXTDVNNnhYaVlQaV8xUWNtWjBPT2ZQNHRLZFVWSmlucGlLLXlpd0s5X3FnOVpiRlFPdzkzVHZqQk0xQUE?oc=5",
-          "source": "Comune di Milano",
-          "published": "2026-12-30T16:40:44+00:00",
+          "title": "CAPODARTE 2027 - Mattatoio (Roma)",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VkpYdEE0ZFV1blM2aDczZXR1YkFUMTdTQ0RrYmRRNTh1cTd3UV9wdTcwdmJfUFY0ZmYtQTV0d3czTHd5dUYzcE9iZXJpRlZtTmd1bTFZdEZ2RmRFaTRj?oc=5",
+          "source": "Mattatoio (Roma)",
+          "published": "2026-12-31T21:04:19+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "卡波达特 2027 - 屠宰场（罗马）",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "mattia zaccagni",
+          "title": "programmi tv oggi",
           "url": "https://trends.google.com/trending/rss?geo=IT",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "今天的电视节目",
+          "translation_status": "translated"
         },
         {
-          "title": "gatto",
+          "title": "california",
           "url": "https://trends.google.com/trending/rss?geo=IT",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:30:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "加利福尼亚州",
+          "translation_status": "translated"
         },
         {
-          "title": "artem dovbyk",
+          "title": "ruud krol",
           "url": "https://trends.google.com/trending/rss?geo=IT",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:30:00+00:00",
+          "published": "2027-01-01T07:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "路德·克罗尔",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -1203,8 +1203,8 @@
           "source": "Facebook",
           "published": "2026-12-25T21:16:52+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "雷新闻。 。节日装饰的桌子、微笑、拥抱和个性化礼物，就像一个大家庭一样。提供传统菜单：烤宽面条、烘肉卷、扁豆、果泥和意大利节日糕点。\n\n这是社区的圣诞节",
+          "translation_status": "translated"
         },
         {
           "title": "Lasagne, arrosto e panettone: a Genova il Natale di Sant'Egidio per quasi 15mila persone - Primocanale",
@@ -1212,8 +1212,8 @@
           "source": "Primocanale",
           "published": "2026-12-26T07:36:46+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "烤宽面条、烤肉和意大利节日糕点：热那亚圣艾智德圣诞节为近 15,000 人带来欢乐 - Primocanale",
+          "translation_status": "translated"
         },
         {
           "title": "Il record silenzioso di Genova: oltre 1.400 volontari al pranzo di Sant’Egidio per 15mila persone - GenovaToday",
@@ -1221,8 +1221,8 @@
           "source": "GenovaToday",
           "published": "2026-12-27T08:00:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "热那亚的沉默记录：超过 1,400 名志愿者在圣艾智德午餐会上为 15,000 人提供午餐 - GenovaToday",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -1231,60 +1231,60 @@
     "NL": {
       "news": [
         {
-          "title": "Vreugdevuren Den Haag vervroegd aangestoken, ook vuurwerk al de lucht in - NOS",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONE5KYjhIdG9tRGttdFRoNVliWC1CNFI4MVpwMXdsMGxuQUdNWlg5NHlyUFRrNzd3OGxHTGFyQVYwYUoycFlKQWtJbVlGSms4OW5ZSXJTTmNKXzk2OHRIaU9qYzN6bTMtZlVSdEh4VTJGdmttSnNscTRHd05aNm5hYjlfZWNYQkVUOXZCNnFQUkNIQ1I5MldoUVB0c2c4TldidXV0Wg?oc=5",
+          "title": "Grote brand op Vredeoord in Den Haag - AD.nl",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdmUtV0luYXNmTXBHRjctRWYxQ3huZndkZmRIMjlSZWJoSXk1TWl5a1lUU1ZUMGVGOS1yOWlibVRkNVdiUHQ0WVBwQ0VxVXJ6amZpMWQ0SzNYMWhaOXZ0bE13VkhFV3BMSmMxMldzNlpvOWpIS190THUwQnotRDl4bTFFQllTM2k5ckFsRQ?oc=5",
+          "source": "AD.nl",
+          "published": "2026-12-31T23:55:00+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "海牙 Vredeoord 发生重大火灾 - AD.nl",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Zes mensen gered bij brand in Den Haag - NOS",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hUkJSQ21ZUG40dGJVcWZZdEh4RXJXT015ZFRyUHNWaEZnR1NDUUZlWVdPTU5teUdNUC1PZzlxQ3FEQVNraE1ac2tVWmViWmNVcUFvUTdxcWdSTC1GemYxZlY5OV9scTZmV2xkLWN6Y05fZUFUbzN2RA?oc=5",
           "source": "NOS",
-          "published": "2026-12-30T23:29:07+00:00",
+          "published": "2026-12-31T20:19:32+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "海牙火灾中六人获救 - NOS",
+          "translation_status": "translated"
         },
         {
-          "title": "Betalingen gemeente vertraagd door storing bij BNG Bank - Gemeente Den Haag",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOENvak5McG9xcjRrd1hUZUZSYlgzNGs3RVJiWGh3UWh0d1NJNGdfZENpLWM1aDRtZVZnRkJHdW5HRnBvX2FMRXBSSEJQVEFxaktpWTVOX3VtTGw5NkdJRmVWS0JETmtHQldfNS1zSEIxNGQ5cVpuSlFWMGU2LTlsYk55d1RUeXdpWTlrUmR4LXhlMDQ?oc=5",
-          "source": "Gemeente Den Haag",
-          "published": "2026-12-30T13:56:42+00:00",
+          "title": "Dit is ADO Den Haag van plan op de winterse transfermarkt - Voetbal International",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1ZGRnVMQVZ2SnVJOFRHOGQwSTFjTnRRRW5IWFlaV1ZIX2ZZMTJERmduaTN6WkRoV1RZLTlsSmlWSzFtdlhXNXFrRktDd25VMU9DLTEwaVI1cDJLLWFtY2VPUjYzV042VnN1dnNhM1YtdWc2dEFZejVNS1VJa1Q0OHhwdlZzQQ?oc=5",
+          "source": "Voetbal International",
+          "published": "2027-01-01T07:17:00+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Hoe kijken kiezers terug op 10 maanden minderheidskabinet? 'Den Haag moet er nog ernstig aan wennen' - EenVandaag",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM3pYZzZ2Sm9WYXpIOThRcEJCZTU2U2RvNUhXVTM3Q21OYXZOX0hzTmNjTzJtZEJBME1BS2pWZFozRDZ6TS1rZzU5RkVPOUNER2hBV0lrODFHNnhQelZHSzF5UU85SWxmTjFSaGY4NlNFejB4RmNoVHVzZnlRUWdjcXdCNlNyNS1ndXJMQ1pyU3dvOHNFYlNUbVA3TWF0OWxnOWZwZkVDdXg2YTVkeWdEVUtZcVEwX3RlOWRWX2pHQ3o3S1NRRFBmMW1WMXIwSVJlaEdQRTRhQ2NVWXA3VFVtbWFTSEtfTHB1dzYwTE9R?oc=5",
-          "source": "EenVandaag",
-          "published": "2026-12-31T05:04:03+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "这就是海牙 ADO 计划在冬季转会市场上做的事情 - Voetbal International",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "ns datalek",
+          "title": "henricapolder",
           "url": "https://trends.google.com/trending/rss?geo=NL",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "亨利卡波尔德",
+          "translation_status": "translated"
         },
         {
-          "title": "olivier boscagli",
+          "title": "mishandeling",
           "url": "https://trends.google.com/trending/rss?geo=NL",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T08:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "虐待",
+          "translation_status": "translated"
         },
         {
-          "title": "31 december",
+          "title": "toto wolff",
           "url": "https://trends.google.com/trending/rss?geo=NL",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T07:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "托托·沃尔夫",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -1485,8 +1485,8 @@
           "source": "Truineer",
           "published": "2026-12-30T22:43:09+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "特别热烈欢迎来到 Sint-Trudo 产科病房 - Truineer",
+          "translation_status": "translated"
         },
         {
           "title": "Hij koopt de Pagani ‘Cinque’ die de oprichter van het merk 15 jaar lang heeft gehouden... voor 28 miljoen dollar - ItalPassion",
@@ -1494,8 +1494,8 @@
           "source": "ItalPassion",
           "published": "2026-12-29T15:51:59+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "他以 2800 万美元的价格买下了品牌创始人保留了 15 年的帕加尼“Cinque” - ItalPassion",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -1504,60 +1504,60 @@
     "NO": {
       "news": [
         {
-          "title": "Trondheim: Ni biler ødelagt i brann ved bilforretning - VG",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WRnBLay1SU2JlZEhrdU9oTzVsd2Q4SzJQT3lNRUNLLW12LWRETk1XTmR3eTVJUzBGdWFzV0hVdkJOVURyZk1NSDR0TGRLd0NTV3Y4NUFZRnBSZWNMcV9Mc0k1cTBXRTFoYUh2Rmk3b084TjRISTVB?oc=5",
-          "source": "VG",
-          "published": "2026-12-31T05:27:32+00:00",
+          "title": "Politiet, Helse | Brann på balkong: – Åpne flammer - Avisa Oslo",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1LUh3dUtEU0V6TGdyVGdwVkpWVzhBUElXTkE5YS1WZEIzMG1EX2pvcDFxbmIyRU9kNm9YNjF1LTBrcTlVS20ybHQzd2x2X2V1NEV5dW4xYnlOdHJyUjduRmhnWGVaa0laaG45V25B?oc=5",
+          "source": "Avisa Oslo",
+          "published": "2026-12-31T23:53:30+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "警察、健康 |阳台起火： – 明火 - Avisa Oslo",
+          "translation_status": "translated"
         },
         {
-          "title": "Oslo Børs steg 30 prosent: –⁠ Blir ikke et like bra år - E24",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XR0lKTjd4aTNIYkxlLXBaRnphTmwtdy0tdlhIQ2xsQVJEekVIQk1tZ0EwWmR3OHFycDFkaTN1eUdDd1ZqOTkwRDA1Uk94N0VqUERmMDhMelowX1pfcVZDWEFzaGF2dEY4dlpPWXkxYw?oc=5",
-          "source": "E24",
-          "published": "2026-12-30T15:39:31+00:00",
+          "title": "Kritisk skadet etter voldshendelse på sykehjem i Bergen - Bergens Tidende",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVdkeExaak9RNDJ6NDRkeWdpcloyOFl4VVhwYkY3YUdNZFd3WEJZQndtUnNobFo3Znc1S0U5Q1Y2OFR1a0lYb2FwbGUwaFFLU05TcE16MFBkdS0ydGJLXzNhaHhCRlFJVEdBMXRWQ2Q4V3M1WXVFWlVMbzQ0ZE5CM3FZWmNZN09MZFp5cw?oc=5",
+          "source": "Bergens Tidende",
+          "published": "2026-12-31T08:41:48+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "卑尔根疗养院发生暴力事件后重伤 - Bergens Tidende",
+          "translation_status": "translated"
         },
         {
-          "title": "Flere biler i brann ved bilbutikk - NRK",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54Yy1CREVIdTB0UUdiSkQyV25PQnFsczREWmV1dV9KdjJjamZUekFhTU1jc2NaOXBZcmxXd2ZJMnoxWUE0a0Rla1Y0bHVmU0I1Mm04ZWxHSG56QWN0N1NENElIMUE3VFpETy1penlfbXNBQ2R6bEZuaHRlWVI?oc=5",
-          "source": "NRK",
-          "published": "2026-12-31T00:16:30+00:00",
+          "title": "Nedrykkskamp: Norge - Tyskland - VGTV",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vWTJFLXNyNHFVQVFqbXhMSDRnSi1lWjhzaHNxSXM5UEhOSjkwMmdvZEtkVVZlVHNBTEo0Q0dUOGdCYTJtemNBV0cyYVR3NjdOcXNiVFA0ZGJfdU0weEVpOGl0eUp6b2ND?oc=5",
+          "source": "VGTV",
+          "published": "2027-01-01T06:50:29+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "保级赛：挪威 - 德国 - VGTV",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "været",
+          "title": "2026",
           "url": "https://trends.google.com/trending/rss?geo=NO",
           "source": "trends.google.com",
-          "published": "2026-12-31T06:00:00+00:00",
+          "published": "2027-01-01T07:30:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2026年",
+          "translation_status": "translated"
         },
         {
-          "title": "погода",
+          "title": "sport i dag",
           "url": "https://trends.google.com/trending/rss?geo=NO",
           "source": "trends.google.com",
-          "published": "2026-12-31T06:00:00+00:00",
+          "published": "2027-01-01T07:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "今天的体育运动",
+          "translation_status": "translated"
         },
         {
-          "title": "jens stoltenberg",
+          "title": "weather",
           "url": "https://trends.google.com/trending/rss?geo=NO",
           "source": "trends.google.com",
-          "published": "2026-12-31T05:10:00+00:00",
+          "published": "2027-01-01T06:40:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "天气",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -1763,8 +1763,8 @@
           "source": "Nettavisen",
           "published": "2026-12-29T12:27:02+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "亿万富翁对瑞典篮球有着疯狂的天赋 - Nettavisen",
+          "translation_status": "translated"
         },
         {
           "title": "«Den store byttedagen» i Hamar: – Så langt har vi gått i minus - Hamar Arbeiderblad",
@@ -1772,17 +1772,17 @@
           "source": "Hamar Arbeiderblad",
           "published": "2026-12-28T16:24:01+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "哈马尔的“大交换日”： - 到目前为止，我们一直处于亏损状态 - Hamar Arbeiderblad",
+          "translation_status": "translated"
         },
         {
-          "title": "Annonsørinnhold: Årets 10 mest hørte lydbøker og serier hos Fabel - Aftenposten",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWZ5LS1vbnlIMTZOcVVENzM2dUJZYld2WjJaSURtT3BicnpJQk1GRUVaTFBsSjhndzJDUjVCZU42bDM2bS1LMVVORUtEeW9Qdm1JdG9xODMtbnpNLXBqWXIyNnF4UExJRGx4eVJUcnQwN19rZkV6NWF5aGJYcHZUcUdDZWVHY0pzUTgzSmJYRmJ2bVU?oc=5",
-          "source": "Aftenposten",
-          "published": "2026-12-21T07:16:49+00:00",
+          "title": "Nyheter, Kultur | I selskap med Cash og Elvis - Aura Avis",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qOUJmWjJ5UWNxVzd5UW1KWXFoQWdMY0pZTkVzMGhlUXRBM1phREVJV2JXeHdiZ095eXdJaG0wWnV4T3J0cUNHdXZQdTJpcW94LUtYQnd5dWhlSE83VVNUWTRDM3c3TUpsU09DVkdxZDIzQQ?oc=5",
+          "source": "Aura Avis",
+          "published": "2026-12-26T17:56:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "新闻、文化 |在卡什和猫王的陪伴下 - Aura Avis",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -1791,60 +1791,60 @@
     "SE": {
       "news": [
         {
-          "title": "Här ska du stå för att se nyårsfyrverkerierna i Göteborg - Sveriges Radio",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVdZRVd4bU1qOHhSX0hmWE1UX1pPTFphMGxhWk1lTTZXcm5mMjdIR0FuY3p6aENiMXp4R1ByM0ttalB0SlpwbE4yUlJNTE5DOUFGNjZpbWgwLVp4TEtLRGFGSVVraUhXZm44QlFEYXdod08tTUY0Q2xNZlQ2ak1qcnNCaVBiT28yX2k2WThlNDZaajFfVUdMOA?oc=5",
-          "source": "Sveriges Radio",
-          "published": "2026-12-31T07:38:53+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Krig, klimat och AI – klarar den nya regeringen tidens utmaningar? - Dagens Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWpsXzdaNnAxLUpnbDdxMG9TWHZTNDYyeDRyR2U4ZFB5Z2hiSXFpbGJVNmZlb3g4bF85TGpxTEZ0QUFOc3I3b0l4RlV6M19YeVg1VEhUUUdPOXNHVklxVGFFSGlqNnhBN19fc3FReEljMmFhNzBZZ0xnR3F6QWU3ZWFiSHRKV2NMMjdyN2hhanZaNG8?oc=5",
-          "source": "Dagens Nyheter",
-          "published": "2026-12-31T05:34:21+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Se hur stjärnhimlen förändrats i norra Sverige – satelliter tar över: ”Chockad” - SVT Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWw5Q1dmNkxqQzdySVJIZ050T3RTbU1UMmhtemh3b0VMM0FmWVRoOGx4Zk9LXzJ3NDJsVUVXNEpxZGdBU0ZCQTJZQzQzRWIwLUxvdW5URi1pTURTczhsZFRoamJiVXFabXg3WTNPWEM0UGhPYy1XTE52c1lSWVZlbWpENk9oV2I2MDBfcU10V3F4Zkd0VnFJNVQ3anVBYXlqR2duVWpXbm9oU3hUVlhyTHpWb19rSGN4SGl4ZTUweHNQX0E?oc=5",
+          "title": "Ishockey: Sverige föll ihop mot USA i junior-VM - SVT Nyheter",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ab1pWTjk0RXYtUGxjaC1CN0VnN3JIWVBzejZibElXNWs4U0RzNjBWR2pkTkhaS1Q2VU9sdnNYVW1rTk9oNWphVzZFYWhZVjNNOHNYYzVUd2tXYXBBMXNSM2diRmxmRjRZR3lPdlJfR1FOaTdaSXZ5dE9Ecw?oc=5",
           "source": "SVT Nyheter",
-          "published": "2026-12-31T04:30:08+00:00",
+          "published": "2027-01-01T04:18:14+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "冰球：瑞典在青少年世界杯上惨败于美国 - SVT Nyheter",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Kristersson bekräftar: Ryska roboten var på väg mot Sverige - TV4 Nyheterna",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEFpb1FtUk1peGN1SElXZVB5QUdUd2hKR1dDeTVlQ0VHUjg4SHE1Y2V6MmdBWGRyU3QybmFSVXQxaERrRFlCMXdob2pIYWl4WE5SckJtRnN2eG1la29pZU5IRS13ZE9jc0kyUEx6RTBONkJyWjllRi1RQS13TkhVcEFWN1J0Q1ppcFBhY3NrREJoY1J6ZGZJMDRHVzk4ZkYwYXdMZWRhRUR5S3VIYTNr?oc=5",
+          "source": "TV4 Nyheterna",
+          "published": "2027-01-01T02:37:30+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "克里斯特森证实：俄罗斯机器人正在前往瑞典的途中 - TV4 Nyheterna",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Sverige föll tungt i sista gruppspelsmatch i JVM - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zVWJkV2NhcFVZT3I2Y2lid2lZZ1R5eXQyNXRzbFFGU2NCblA1QVpzWjd3V2dHNG5tdFBObzJzMGtCbjhaVnk5cjJ0RkZzdDU1dFdRVms0bDJITlVpMlJHaXNPWjJLeFNEZDd1Mm01WWwwcFc1X2c?oc=5",
+          "source": "NHL.com",
+          "published": "2027-01-01T07:29:53+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "瑞典队在 JVM 小组赛最后一场比赛中惨败 - NHL.com",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "therese johaug",
+          "title": "oskar opstad vike",
           "url": "https://trends.google.com/trending/rss?geo=SE",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T07:30:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "奥斯卡·奥普斯塔·维克",
+          "translation_status": "translated"
         },
         {
-          "title": "connor mcdavid",
+          "title": "love härenstam",
           "url": "https://trends.google.com/trending/rss?geo=SE",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T07:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "爱赫伦斯坦",
+          "translation_status": "translated"
         },
         {
-          "title": "malmö ff",
+          "title": "trelleborgs allehanda",
           "url": "https://trends.google.com/trending/rss?geo=SE",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:20:00+00:00",
+          "published": "2027-01-01T07:00:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "各种特瑞堡",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -2040,8 +2040,8 @@
           "source": "Hänt",
           "published": "2026-12-23T15:13:09+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "国王给西尔维娅的秘密礼物 – 生日惊喜 • 这就是她想要的 – 发生了",
+          "translation_status": "translated"
         },
         {
           "title": "Kungliga superåret 2027 – här är allt du behöver veta! - Svensk Damtidning",
@@ -2049,8 +2049,17 @@
           "source": "Svensk Damtidning",
           "published": "2026-12-30T07:00:00+00:00",
           "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "2027 年皇家超级年 - 这是您需要了解的一切！ - 瑞典女性杂志",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Att välja en iPhone 18 Pro Max som julklapp till kvinnor: Vilken färg och version passar dem? - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2Ytd2Y5WEtyTjg1clZQcUxKRGY5NTRjZTNzQ2YxdUlIVm5kVmZjcU80aUtiSzVaaERPZFlRMzhULXQ5Y3FOcV9OeTFKQ1lXRWxNTXFSQkZjMzduTmNSQjdHaUdiejYzeElxNEk4QWxVcWlyOVZMRFM0OVFfcEIyZ05NU2kwYXZSa1lxYUdqQWwyamJlVFBETXI0R1ZYd2RjQzZsRFp1ZnpFWVg3Mnc?oc=5",
+          "source": "Vietnam.vn",
+          "published": "2026-12-31T07:57:53+00:00",
+          "scope": "礼品行业相关新闻（搜索匹配，非销量或搜索指数）",
+          "title_zh": "选择 iPhone 18 Pro Max 作为女性圣诞礼物：哪种颜色和版本适合她们？ - 越南.vn",
+          "translation_status": "translated"
         }
       ],
       "gift_signal_method": "Google News 公开搜索匹配，仅作行业线索，不是 Google Trends 指数或销量",
@@ -2059,60 +2068,60 @@
     "FI": {
       "news": [
         {
+          "title": "Suomi kohtaa nuorten MM-kisojen puolivälierissä Sveitsin – HBO Max ja TV5 lauantai-iltana kello 20.00 - Leijonat",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZC1nejlCd2F2ZVlpLWFQZEdfejdOZUJiU2ZQY1AxdjBJVzlkcms3M0NpNHhqZzBUNVlJTlRIMzNISG1vOXZOMU5Ob1VDR0JuR1JDNVZjdHkxMktkUlB2RVhya1pLVFp1LWc2Y0t5bHYzRjNrWHNIbUJrWGNRUXZXV3p5YVBHUVQ1aEtDMDB5ZlA3aXdCT0xreGZiMlFpclRpNThiclVRV2U4V1VoVXVJa3luckphR2lwMFRjX3p3enZNa2JBY1gtbl9uTjFNVS1DOXc?oc=5",
+          "source": "Leijonat",
+          "published": "2027-01-01T05:19:00+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "芬兰在世界青少年锦标赛四分之一决赛中迎战瑞士 - HBO Max 和 TV5 周六晚 20:00 - Leijonat",
+          "translation_status": "translated"
+        },
+        {
+          "title": "Suomi kaatoi Slovakian 6–2 nuorten MM-kisoissa - Yle",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBqTWFaYUVwRVpUNjdETTBCRlBUZ1RpQUdmcUNSbm9jMWVhSkdpRnlwODdQbkNBMVFKbkpkWlRqaTlNZw?oc=5",
+          "source": "Yle",
+          "published": "2026-12-31T23:33:35+00:00",
+          "scope": "本国热点候选",
+          "title_zh": "世青赛芬兰6-2击败斯洛伐克 - Yle",
+          "translation_status": "translated"
+        },
+        {
           "title": "We Love Helsinki Uudenvuodentanssit 2026 | Osta lippu helposti - Tiketti",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUTJMZXdQY240ZVo1ZkxUaF9mOWczNXd2VXVCSG5QQ2tScEJPOEFvdlFXQ20xc3RabGJGNHpMY3A2cXN4V1BqNWlyNU9hYWJ2Zmo1MFFmT2o1YjUycEc1MThRcVhzVHliSW5DM3JvemkzRzIxRGtnVzRJc0JWYUp6LV83T2p0VjdTUkE1dVRxVDhDRElnUEhpLXh3?oc=5",
           "source": "Tiketti",
-          "published": "2026-12-30T21:09:11+00:00",
+          "published": "2026-12-31T21:30:05+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Nuorten MM-kisojen 2027 ohjelma ja tulokset - Leijonat",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkVBR3l5MGNiV3NYSjlCUEt3TVFOVElITkxrMG53LW1HZU9KRUJBcXV0MC1GYk5INWV0NUNGa3djanBtZ2ZDa1VtU1RyOGxxVGpzRVJ5SEZycHlLZkhZcWxNTW1ZU0Y0bDU0OXB0OVhiVzlPN2FrblJ6OHVSMjN6OVA4Z3VpM1FHeW1YQ3RrcXo1bExZWTR0SmZ1dmVZVWM?oc=5",
-          "source": "Leijonat",
-          "published": "2026-12-31T01:40:00+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "EK:n uusi hallitus 2027 - Elinkeinoelämän keskusliitto",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55Qy02UzN0ekRqWlNsMVRnc2VndUdMVHc3ZjVFVzlzRFMtUk91WlpURklmSkxrbTlIT2FsVVBuby1uQnZfNkZNUVl2WTBUUkU3UWRnV3RRMlhfRTI1UW9pcEdwbnVxbEkxS1VV?oc=5",
-          "source": "Elinkeinoelämän keskusliitto",
-          "published": "2026-12-31T06:55:51+00:00",
-          "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "我们喜欢 2026 年赫尔辛基新年舞会 |轻松购票 - Tiketti",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "raimo helminen",
+          "title": "erna husko",
           "url": "https://trends.google.com/trending/rss?geo=FI",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:50:00+00:00",
+          "published": "2027-01-01T07:50:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "埃尔娜·赫斯科",
+          "translation_status": "translated"
         },
         {
-          "title": "max verstappen",
+          "title": "lenita airisto",
           "url": "https://trends.google.com/trending/rss?geo=FI",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:50:00+00:00",
+          "published": "2027-01-01T07:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "莱尼塔·艾里斯托",
+          "translation_status": "translated"
         },
         {
-          "title": "sara sieppi",
+          "title": "johannes høsflot klæbo",
           "url": "https://trends.google.com/trending/rss?geo=FI",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T07:10:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "约翰内斯·霍斯弗洛特·克莱博",
+          "translation_status": "translated"
         }
       ],
       "products": [
@@ -2308,60 +2317,60 @@
     "PL": {
       "news": [
         {
-          "title": "Zmarła uczestniczka Powstania Warszawskiego Luiza Latkowska \"Lusia\" - TVN24",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZkdmQWcwMEEwVzRHb0RiUEQ3TWNwcWZIWFkyLWhlLXpMR0lrYjVRVHFvRy0wN0h4NWQ1eGNUY3FGVlhOS0E4ZF9xMllJNHBMeDYtOU50LVk3MXFYdkQySkZYRjRPazRYblNGcGR0R1ZBUzNVdll2QUZDZUlKTU55QThUb3BPend5M1NiOU1JcHY3aU5rQTBDWDU5aXVWVTJIeTVSQkxlME5aWGtfc2FxUEpkeEVaa01HQ1paT3hMWWtGU0FIM2JIQUFZYlZQUQ?oc=5",
-          "source": "TVN24",
-          "published": "2026-12-31T06:43:11+00:00",
+          "title": "O której gra Maja Chwalińska? Mecz Polska - Szwajcaria w United Cup [TRANSMISJA] - Interia Sport",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNG5BQS1EY2ktcDlqckRJU2YtNk5KTmFoVG9BNUVNeGRiNmFydV82TEJNcDJoVW5RRHgtZG9ZcHNIWXV5S3RrN0s4QkdBSDlnakl5UmswaXVwY3UxNHY5Z0hfWWdoZkltekhuV2d4VUZ0R2VzZFVjdnJWQlIwUEg2U1ZydHdVMkJ3cF9mZDdDVW1EcTM1cGpSMTA4SUpmczFVbHdKYjhfMXNMSzJIeUE?oc=5",
+          "source": "Interia Sport",
+          "published": "2027-01-01T05:30:01+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "Maja Chwalińska 的演出时间是什么时候？波兰队对阵瑞士队的联合杯比赛 [转播] - Interia Sport",
+          "translation_status": "translated"
         },
         {
-          "title": "Minister Balczun zapowiada nowy etap. \"Będziemy wyciągać konsekwencje\" - Business Insider Polska",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX1VoVU0xWVJwYWVibVpvdTYtNThSTUxydUVwVkN1WG85d1REXzVaY2duSE1qbzJmQWJYSTRKM0xNeXEzYkRQUWppMGlnRjVua0tRVzE1VlBvcTBwWHlMMmxYRE9xSXJENGZzUFAydjF4NUFlVjBzRDluWG9IOVdEaTdIOWFwSVV2TGFhN1hGVmd5U19QRDNhQmlDVUh2djdxckNSbXFJZlJvaU9yM3FGcEdncTRZczVxcVEtU0JzWDRkRy1TNXNlSlpn?oc=5",
-          "source": "Business Insider Polska",
-          "published": "2026-12-31T06:58:13+00:00",
+          "title": "Polska powitała Nowy Rok. Tak wyglądał sylwester [ZDJĘCIA I NAGRANIA] - Wiadomości Onet",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42d3ltZExWWWQxSmpFNTZmYVpGZWxMTWRZVnBtakpyNFF1Q09URGJ5VE5WdE1rWHNqdk8tcXQtME5JYlM5dEY1cjc1VTQ0eVdRYmwxTDR3S0hrak9WOTNtYXVRckh5QXUzZEdpdFMtVEkySTQxSFh5Xw?oc=5",
+          "source": "Wiadomości Onet",
+          "published": "2026-12-31T23:00:23+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "波兰迎来了新年。这就是除夕夜的样子 [照片和录音] - Onet 新闻",
+          "translation_status": "translated"
         },
         {
-          "title": "Gdzie obejrzeć mecz Polska - Szwajcaria w United Cup? - www.polsatsport.pl",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMW8zTGRlSE5NazdCcEJXVDNWSEdKOHhHekNqMkp4M01JWGxqd0VOX0lDZm5tLUVhNjRSTk1CcUhuN0pNTkJtWkNRMzRlYXVFUm0wZ0tiekZwdEI2MzRCcWxrNG9VRUxOVkQ2bThiSjVaRUNRVllFeXQ0X1o3YVFFaXlOcGtKakljNWNqdlM4UDNxTFJheUh6aGhtQk56T0RjTjczemJEbUNpVVM1ZXRFT2liNlJ1ZE52aWhWTzZFWQ?oc=5",
-          "source": "www.polsatsport.pl",
-          "published": "2026-12-30T18:40:00+00:00",
+          "title": "️⚽ Jak odpowiedzialnie wprowadzać młodych zawodników do pierwszej drużyny Polonii Warszawa? - Betclic 1 Liga",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2lxWmo2emwwdjNFQ0pXYWJoVFUxbk9JRUEwMGU5RXpBUnpKamc3ZXpPOEZzdUxYQjhJbG9GUEdRVjlNblo4WmZkdEYxVHo1NFBrMGk1UjhzcTNVc1JXajVCRlU1dUJvWmQ0Tld6cjFzWkRrNDVPb0ZnblNSZ0JtQkNvTEpsSDhvOHJFa2xTeTBTMkktSW13VVlOOHB2Z2cwVjBVdHpaWFh4b0s1NXdrakd0eklsODZfNmVvb2hoN05lcDAzWk81Z3RrYjJkZDRhZ2liUlNwQ1dZdTUyY0FZb1Ixc0p6RlBRbnJGRkFSU09xVWtfQkE?oc=5",
+          "source": "Betclic 1 Liga",
+          "published": "2027-01-01T06:25:12+00:00",
           "scope": "本国热点候选",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "️⚽ 如何负责任地将年轻球员引入华沙波洛尼亚一线队？ - 贝特利奇 1 甲级联赛",
+          "translation_status": "translated"
         }
       ],
       "trending": [
         {
-          "title": "trybunał",
+          "title": "telewizja republika",
           "url": "https://trends.google.com/trending/rss?geo=PL",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:50:00+00:00",
+          "published": "2027-01-01T07:40:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "共和电视台",
+          "translation_status": "translated"
         },
         {
-          "title": "iran",
+          "title": "refundacja",
           "url": "https://trends.google.com/trending/rss?geo=PL",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T07:40:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "退款",
+          "translation_status": "translated"
         },
         {
-          "title": "stranger things",
+          "title": "lotto",
           "url": "https://trends.google.com/trending/rss?geo=PL",
           "source": "trends.google.com",
-          "published": "2026-12-31T07:40:00+00:00",
+          "published": "2027-01-01T07:30:00+00:00",
           "scope": "当地综合热搜（非礼品需求）",
-          "title_zh": "",
-          "translation_status": "unavailable"
+          "title_zh": "乐透",
+          "translation_status": "translated"
         }
       ],
       "products": [
